@@ -31,7 +31,7 @@ WHAT IF? is a vertical animated series that follows one impossible change throug
 5. The cost: what breaks, and who pays.
 6. The outcome: where the world settles, plus one philosophical turn.
 
-**Premise Lock (rule):** before any script, the premise is written as one sentence stating the single change, who it applies to, when, and what stays the same. "What if everyone developed a rich mentality?" fails this test until "rich mentality" is defined as specific behaviours. "What if money disappeared tomorrow?" must say whether debts, ownership and barter also disappear.
+**Premise Lock (rule):** before any script, the premise is written as one sentence stating the single change, who it applies to, when, and what stays the same. "What if everyone became self-sufficient?" fails this test until "self-sufficient" is defined as specific behaviours. "What if money disappeared tomorrow?" must say whether debts, ownership and barter also disappear.
 
 **Content pillars** (for variety across the feed): Money and Work, Mind and Body, Technology, Society and Power, Planet and Nature.
 
@@ -277,7 +277,7 @@ The creative direction is strong, but the biggest risk is the gap between the lo
 3. **"Explain in detail" conflicts with fast pacing.** A 75-second script holds only about 170 to 200 words. Depth has to live in the pictures and the Day Counter, not in the narration.
 4. **Popular premises are crowded.** Mind-reading, no sleep, money vanishing and AI taking jobs are familiar "what if" topics. I have not yet researched competing channels, so differentiation currently rests on treatment: the Ripple, the Day Counter, tight cause and effect, and the Human Test.
 5. **Platform policy risk is unverified.** Repetitive, templated AI-made content can run into monetisation and disclosure rules on YouTube and Instagram. I have not checked the current rules. Original scripts, a distinctive voice and real editorial control are the safest defence, and the rules must be verified before you invest heavily.
-6. **Speculation must be labelled.** These are scenario studies, not forecasts. Premises like "a rich mentality" can drift into motivational claims that cannot be supported, so they need precise definitions or a different angle.
+6. **Speculation must be labelled.** These are scenario studies, not forecasts. Broad lifestyle or mindset premises can drift into motivational claims that cannot be supported, so they need precise definitions or a different angle.
 7. **Audience and language are undecided.** They shape the narrator, the cultures shown, the captions and the topics, so they should be fixed before the first script.
 
 ## 11. One-page series bible
