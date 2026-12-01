@@ -1,12 +1,16 @@
-# Most Important — Reusable Production Library
+# Most Important — Retained Production References
 
-This folder contains the strongest approved assets and source material to reuse in animation and future creative projects.
+This folder now contains only material worth carrying forward after the Rich Mentality project cleanup.
 
-- `Character_References/` — approved character model, colour and expression sheets plus the character design guide.
-- `Environment_References/` — original environment design rules, consistency guide and earlier correction history.
-- `Environment_References_v2/` — destination for the latest corrected Module 03 images, vertical compositions, QA reports and rebuildable source package. The reports are in `Reports/`; see that folder's README for the upload status.
-- `Storyboard_and_Research/` — Rich Mentality research and story material.
-- `Production_Guides/` — production reports and cross-project references.
-- `Animation_Assets/` — reusable animation tests and assets.
+## Keep for future projects
 
-Use the latest approved v2 environment references over the original images in `02_Old_Images/`. Do not mistake still-image layout approval for animation approval.
+- `Animation_Assets/Reference_Projects/Beru_vs_Meruem_Pixel_Test/` — the Beru vs Meruem animation reference test, its storyboard/cues, report and rendered test video. This is part of the Beru vs Meruem project and has been preserved.
+- `Production_Guides/Legacy_Reference/WHAT-IF-Series-Bible-v1.md` — a reusable framework for future animated thought experiments: premise definition, episode structure, narration style, character consistency, world-building, vertical framing and production checks. Treat it as a starting reference, not an unchangeable rulebook.
+
+## General guidance
+
+- Keep project-specific scripts, research, character sheets, environments, reports and exports inside that project's own folder.
+- Keep reusable production frameworks separate from individual episode assets.
+- Preserve approved source references and final deliverables; remove temporary prototypes only after confirming they are no longer needed.
+
+Rich Mentality-specific production files and assets were removed in the cleanup commit. Beru vs Meruem project files were not included in the deletion set.
