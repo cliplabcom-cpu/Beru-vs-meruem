@@ -12,3 +12,5 @@ Current render:
 - `Tests/Scene_01_Pixel_Test_1080p.mp4` — 30-second pixel-art test at 1920×1080, 24 fps.
 
 Keep test renders clearly labelled. Do not call this the final battle.
+- `Tests/Scene_02_Pixel_Test_1080p_text.mp4` and `_notext.mp4` — Scene 02, 30 s, with synthesized SFX (no voice). Compressed share encodes; full-quality masters were not uploaded.
+- `Source_Projects/Scene_02_Procedural_Pixel_Rig/src/` — Python source (rig, world/FX, wounds, choreography, audio, sprite export) that renders Scene 02.

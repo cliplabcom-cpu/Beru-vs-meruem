@@ -25,6 +25,7 @@ Character-design and environment folders currently contain guidance/placeholders
 - Beru: exactly two arms/hands, two wings, two antennae and two glowing eyes.
 - Meruem: ivory/mint body, dark-green core, purple markings, central head crest and thick tail; no side horns.
 - Scene 01 ends with Beru alive in the rubble; the full battle is not completed.
+- Scene 02 (30 s test, 1920×1080, 24 fps) continues from Scene 01 and ends on a cliffhanger: Meruem's Rage Blast detonates on a one-armed, wing-torn Beru. Scene 02 dialogue is PROPOSED. See `02_Fight_Scenes/Scene_02_30s_Continuation/` for the injury continuity ledger Scene 03 must follow.
 
 ## File management rules
 

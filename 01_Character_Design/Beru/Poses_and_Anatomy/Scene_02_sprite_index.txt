@@ -1,0 +1,3 @@
+beru_poses: crouch, rise, ready, coil, up, hover, wind, dive, dash, skid, hit, tumble, down, flare
+meruem_poses: stand, guard, brace, crouch, leap, punch, catch, slamup, slamdn, rip0, rip1, rage, thrust
+beru_injury_states: intact | right-forearm severed (sevA) | far-wing torn (subtle, far wing only) | severed+torn+regen 40%
