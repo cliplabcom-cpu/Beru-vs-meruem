@@ -34,3 +34,7 @@ Character-design and environment folders currently contain guidance/placeholders
 - Keep original reference images unchanged; work from copies.
 - Mark dialogue as proposed until approved.
 - Do not label a test render as a final battle.
+
+## Scene 02 revision v2
+
+Awaiting review. Start with `05_Production_Reports/Scene_02_v2_Revision_Report.md`. Scene 01 has not been revised.
