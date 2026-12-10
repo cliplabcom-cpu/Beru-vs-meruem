@@ -1,0 +1,1030 @@
+{
+ "scene": "scene01",
+ "sample_rate": 48000,
+ "duration_s": 30.0,
+ "voice": "NONE (no speech tool available); roar/scream are synth placeholders",
+ "events": [
+  {
+   "out_frame": 26,
+   "time_s": 1.083,
+   "kind": "swoop",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.6,
+   "power": null
+  },
+  {
+   "out_frame": 56,
+   "time_s": 2.333,
+   "kind": "land",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.9,
+   "power": 1.0
+  },
+  {
+   "out_frame": 60,
+   "time_s": 2.5,
+   "kind": "wing_flap",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.5,
+   "power": null
+  },
+  {
+   "out_frame": 74,
+   "time_s": 3.083,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.8,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 81,
+   "time_s": 3.375,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.8,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 88,
+   "time_s": 3.667,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.8,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 90,
+   "time_s": 3.75,
+   "kind": "step",
+   "sfx": null,
+   "pan": -0.02,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 95,
+   "time_s": 3.958,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.8,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 102,
+   "time_s": 4.25,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.76,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 109,
+   "time_s": 4.542,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.73,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 116,
+   "time_s": 4.833,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.66,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 123,
+   "time_s": 5.125,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.62,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 130,
+   "time_s": 5.417,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.56,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 137,
+   "time_s": 5.708,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.52,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 144,
+   "time_s": 6.0,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.45,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 150,
+   "time_s": 6.25,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.7,
+   "power": 0.4
+  },
+  {
+   "out_frame": 151,
+   "time_s": 6.292,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.46,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 156,
+   "time_s": 6.5,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.47,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 307,
+   "time_s": 12.792,
+   "kind": "roar",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.8,
+   "power": 1.0
+  },
+  {
+   "out_frame": 310,
+   "time_s": 12.917,
+   "kind": "aura_on",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.7,
+   "power": null
+  },
+  {
+   "out_frame": 315,
+   "time_s": 13.125,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.48,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 366,
+   "time_s": 15.25,
+   "kind": "hit",
+   "sfx": "claw_block",
+   "pan": 0.48,
+   "gain": 1.0,
+   "power": 1.0
+  },
+  {
+   "out_frame": 380,
+   "time_s": 15.833,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 382,
+   "time_s": 15.917,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.53,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 388,
+   "time_s": 16.167,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 393,
+   "time_s": 16.375,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 395,
+   "time_s": 16.458,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 410,
+   "time_s": 17.083,
+   "kind": "hit",
+   "sfx": "kick_guard",
+   "pan": 0.48,
+   "gain": 1.0,
+   "power": 1.3
+  },
+  {
+   "out_frame": 426,
+   "time_s": 17.75,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.6,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 427,
+   "time_s": 17.792,
+   "kind": "land",
+   "sfx": null,
+   "pan": 0.19,
+   "gain": 0.9,
+   "power": 0.6
+  },
+  {
+   "out_frame": 438,
+   "time_s": 18.25,
+   "kind": "hit",
+   "sfx": "parry",
+   "pan": 0.49,
+   "gain": 1.0,
+   "power": 0.7
+  },
+  {
+   "out_frame": 446,
+   "time_s": 18.583,
+   "kind": "hit",
+   "sfx": "parry",
+   "pan": 0.48,
+   "gain": 1.0,
+   "power": 0.7
+  },
+  {
+   "out_frame": 454,
+   "time_s": 18.917,
+   "kind": "hit",
+   "sfx": "parry",
+   "pan": 0.48,
+   "gain": 1.0,
+   "power": 0.8
+  },
+  {
+   "out_frame": 462,
+   "time_s": 19.25,
+   "kind": "hit",
+   "sfx": "catch",
+   "pan": 0.46,
+   "gain": 1.0,
+   "power": 0.9
+  },
+  {
+   "out_frame": 465,
+   "time_s": 19.375,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 466,
+   "time_s": 19.417,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 467,
+   "time_s": 19.458,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 468,
+   "time_s": 19.5,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 469,
+   "time_s": 19.542,
+   "kind": "whoosh",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.55,
+   "power": null
+  },
+  {
+   "out_frame": 470,
+   "time_s": 19.583,
+   "kind": "hit",
+   "sfx": "knee",
+   "pan": 0.41,
+   "gain": 1.0,
+   "power": 1.3
+  },
+  {
+   "out_frame": 482,
+   "time_s": 20.083,
+   "kind": "hit",
+   "sfx": "backhand",
+   "pan": 0.37,
+   "gain": 1.0,
+   "power": 1.4
+  },
+  {
+   "out_frame": 502,
+   "time_s": 20.917,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.45,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 507,
+   "time_s": 21.125,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.48,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 513,
+   "time_s": 21.375,
+   "kind": "aura_on",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.7,
+   "power": null
+  },
+  {
+   "out_frame": 519,
+   "time_s": 21.625,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.46,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 537,
+   "time_s": 22.375,
+   "kind": "hit",
+   "sfx": "tail",
+   "pan": 0.27,
+   "gain": 1.0,
+   "power": 1.3
+  },
+  {
+   "out_frame": 556,
+   "time_s": 23.167,
+   "kind": "land",
+   "sfx": null,
+   "pan": -0.02,
+   "gain": 0.9,
+   "power": 0.7
+  },
+  {
+   "out_frame": 560,
+   "time_s": 23.333,
+   "kind": "charge",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.8,
+   "power": null
+  },
+  {
+   "out_frame": 562,
+   "time_s": 23.417,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.47,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 566,
+   "time_s": 23.583,
+   "kind": "aura_on",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.7,
+   "power": null
+  },
+  {
+   "out_frame": 597,
+   "time_s": 24.875,
+   "kind": "blast",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 1.0,
+   "power": 1.5
+  },
+  {
+   "out_frame": 601,
+   "time_s": 25.042,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.45,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 601,
+   "time_s": 25.042,
+   "kind": "hit",
+   "sfx": "beam",
+   "pan": 0.37,
+   "gain": 1.0,
+   "power": 1.4
+  },
+  {
+   "out_frame": 610,
+   "time_s": 25.417,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.48,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 616,
+   "time_s": 25.667,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.46,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 628,
+   "time_s": 26.167,
+   "kind": "wall",
+   "sfx": null,
+   "pan": -0.44,
+   "gain": 1.0,
+   "power": 1.8
+  },
+  {
+   "out_frame": 642,
+   "time_s": 26.75,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.45,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 647,
+   "time_s": 26.958,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.47,
+   "gain": 0.7,
+   "power": 0.5
+  },
+  {
+   "out_frame": 665,
+   "time_s": 27.708,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.41,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 672,
+   "time_s": 28.0,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.34,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 676,
+   "time_s": 28.167,
+   "kind": "land",
+   "sfx": null,
+   "pan": -0.45,
+   "gain": 0.9,
+   "power": 0.5
+  },
+  {
+   "out_frame": 679,
+   "time_s": 28.292,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.3,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 686,
+   "time_s": 28.583,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.24,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 693,
+   "time_s": 28.875,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.2,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 698,
+   "time_s": 29.083,
+   "kind": "eyes_flare",
+   "sfx": null,
+   "pan": 0.0,
+   "gain": 0.6,
+   "power": null
+  },
+  {
+   "out_frame": 700,
+   "time_s": 29.167,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.13,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 707,
+   "time_s": 29.458,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.1,
+   "gain": 0.7,
+   "power": 1.0
+  },
+  {
+   "out_frame": 712,
+   "time_s": 29.667,
+   "kind": "step",
+   "sfx": null,
+   "pan": 0.14,
+   "gain": 0.7,
+   "power": 0.5
+  }
+ ],
+ "sync_check": [
+  {
+   "frame": 26,
+   "kind": "swoop",
+   "onset_within_1_frame": true,
+   "peak": 0.077
+  },
+  {
+   "frame": 56,
+   "kind": "land",
+   "onset_within_1_frame": true,
+   "peak": 0.657
+  },
+  {
+   "frame": 60,
+   "kind": "wing_flap",
+   "onset_within_1_frame": true,
+   "peak": 0.282
+  },
+  {
+   "frame": 74,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.22
+  },
+  {
+   "frame": 81,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.234
+  },
+  {
+   "frame": 88,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.25
+  },
+  {
+   "frame": 90,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.09
+  },
+  {
+   "frame": 95,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.26
+  },
+  {
+   "frame": 102,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.244
+  },
+  {
+   "frame": 109,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.221
+  },
+  {
+   "frame": 116,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.233
+  },
+  {
+   "frame": 123,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.26
+  },
+  {
+   "frame": 130,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.216
+  },
+  {
+   "frame": 137,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.22
+  },
+  {
+   "frame": 144,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.24
+  },
+  {
+   "frame": 150,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.22
+  },
+  {
+   "frame": 151,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.22
+  },
+  {
+   "frame": 156,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.123
+  },
+  {
+   "frame": 307,
+   "kind": "roar",
+   "onset_within_1_frame": true,
+   "peak": 0.641
+  },
+  {
+   "frame": 310,
+   "kind": "aura_on",
+   "onset_within_1_frame": true,
+   "peak": 0.476
+  },
+  {
+   "frame": 315,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.379
+  },
+  {
+   "frame": 366,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 1.728
+  },
+  {
+   "frame": 380,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.241
+  },
+  {
+   "frame": 382,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.677
+  },
+  {
+   "frame": 388,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.278
+  },
+  {
+   "frame": 393,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.403
+  },
+  {
+   "frame": 395,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.646
+  },
+  {
+   "frame": 410,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 2.616
+  },
+  {
+   "frame": 426,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.47
+  },
+  {
+   "frame": 427,
+   "kind": "land",
+   "onset_within_1_frame": true,
+   "peak": 0.47
+  },
+  {
+   "frame": 438,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 0.725
+  },
+  {
+   "frame": 446,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 0.692
+  },
+  {
+   "frame": 454,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 0.744
+  },
+  {
+   "frame": 462,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 1.509
+  },
+  {
+   "frame": 465,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.25
+  },
+  {
+   "frame": 466,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.492
+  },
+  {
+   "frame": 467,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 0.843
+  },
+  {
+   "frame": 468,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 1.042
+  },
+  {
+   "frame": 469,
+   "kind": "whoosh",
+   "onset_within_1_frame": true,
+   "peak": 4.03
+  },
+  {
+   "frame": 470,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 4.03
+  },
+  {
+   "frame": 482,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 5.138
+  },
+  {
+   "frame": 502,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.118
+  },
+  {
+   "frame": 507,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.114
+  },
+  {
+   "frame": 513,
+   "kind": "aura_on",
+   "onset_within_1_frame": true,
+   "peak": 0.011
+  },
+  {
+   "frame": 519,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.112
+  },
+  {
+   "frame": 537,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 5.349
+  },
+  {
+   "frame": 556,
+   "kind": "land",
+   "onset_within_1_frame": true,
+   "peak": 0.493
+  },
+  {
+   "frame": 560,
+   "kind": "charge",
+   "onset_within_1_frame": true,
+   "peak": 0.084
+  },
+  {
+   "frame": 562,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.136
+  },
+  {
+   "frame": 566,
+   "kind": "aura_on",
+   "onset_within_1_frame": true,
+   "peak": 0.045
+  },
+  {
+   "frame": 597,
+   "kind": "blast",
+   "onset_within_1_frame": true,
+   "peak": 0.588
+  },
+  {
+   "frame": 601,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 3.385
+  },
+  {
+   "frame": 601,
+   "kind": "hit",
+   "onset_within_1_frame": true,
+   "peak": 3.385
+  },
+  {
+   "frame": 610,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 1.074
+  },
+  {
+   "frame": 616,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 1.207
+  },
+  {
+   "frame": 628,
+   "kind": "wall",
+   "onset_within_1_frame": true,
+   "peak": 2.109
+  },
+  {
+   "frame": 642,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 1.61
+  },
+  {
+   "frame": 647,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 2.206
+  },
+  {
+   "frame": 665,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.212
+  },
+  {
+   "frame": 672,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.215
+  },
+  {
+   "frame": 676,
+   "kind": "land",
+   "onset_within_1_frame": true,
+   "peak": 0.44
+  },
+  {
+   "frame": 679,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.202
+  },
+  {
+   "frame": 686,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.181
+  },
+  {
+   "frame": 693,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.21
+  },
+  {
+   "frame": 698,
+   "kind": "eyes_flare",
+   "onset_within_1_frame": true,
+   "peak": 0.205
+  },
+  {
+   "frame": 700,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.307
+  },
+  {
+   "frame": 707,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.236
+  },
+  {
+   "frame": 712,
+   "kind": "step",
+   "onset_within_1_frame": true,
+   "peak": 0.128
+  }
+ ]
+}

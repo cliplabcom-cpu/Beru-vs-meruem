@@ -1,0 +1,7923 @@
+{
+ "cues": [
+  {
+   "out": 12,
+   "sim": 12,
+   "kind": "step",
+   "who": "B",
+   "x": 276.3182345914859,
+   "power": 0.5
+  },
+  {
+   "out": 14,
+   "sim": 14,
+   "kind": "step",
+   "who": "M",
+   "x": 640.9681147727861,
+   "power": 1.0
+  },
+  {
+   "out": 21,
+   "sim": 21,
+   "kind": "step",
+   "who": "M",
+   "x": 642.4364488149624,
+   "power": 1.0
+  },
+  {
+   "out": 28,
+   "sim": 28,
+   "kind": "step",
+   "who": "M",
+   "x": 623.7373455420163,
+   "power": 1.0
+  },
+  {
+   "out": 35,
+   "sim": 35,
+   "kind": "step",
+   "who": "M",
+   "x": 625.2056795841921,
+   "power": 1.0
+  },
+  {
+   "out": 42,
+   "sim": 42,
+   "kind": "step",
+   "who": "M",
+   "x": 606.5065763112481,
+   "power": 1.0
+  },
+  {
+   "out": 46,
+   "sim": 46,
+   "kind": "step",
+   "who": "B",
+   "x": 312.63940651736885,
+   "power": 1.0
+  },
+  {
+   "out": 49,
+   "sim": 49,
+   "kind": "step",
+   "who": "M",
+   "x": 607.9749103534239,
+   "power": 1.0
+  },
+  {
+   "out": 56,
+   "sim": 56,
+   "kind": "step",
+   "who": "M",
+   "x": 589.2758070804778,
+   "power": 1.0
+  },
+  {
+   "out": 58,
+   "sim": 58,
+   "kind": "step",
+   "who": "B",
+   "x": 283.86285669166216,
+   "power": 0.5
+  },
+  {
+   "out": 63,
+   "sim": 63,
+   "kind": "step",
+   "who": "M",
+   "x": 584.5629445414575,
+   "power": 1.0
+  },
+  {
+   "out": 68,
+   "sim": 68,
+   "kind": "step",
+   "who": "M",
+   "x": 595.0518334303467,
+   "power": 0.5
+  },
+  {
+   "out": 75,
+   "sim": 75,
+   "kind": "step",
+   "who": "B",
+   "x": 298.30095968372405,
+   "power": 1.0
+  },
+  {
+   "out": 80,
+   "sim": 80,
+   "kind": "step",
+   "who": "B",
+   "x": 328.6396702210919,
+   "power": 0.5
+  },
+  {
+   "out": 109,
+   "sim": 109,
+   "kind": "step",
+   "who": "B",
+   "x": 304.8494894164446,
+   "power": 0.5
+  },
+  {
+   "out": 114,
+   "sim": 114,
+   "kind": "step",
+   "who": "B",
+   "x": 311.8886239904841,
+   "power": 0.5
+  },
+  {
+   "out": 117,
+   "sim": 117,
+   "kind": "land",
+   "who": "B",
+   "x": 323.09999999999997,
+   "power": 1.0
+  },
+  {
+   "out": 117,
+   "sim": 117,
+   "kind": "launch",
+   "who": "B",
+   "power": 1.0
+  },
+  {
+   "out": 126,
+   "sim": 126,
+   "kind": "step",
+   "who": "M",
+   "x": 583.1532796399644,
+   "power": 0.5
+  },
+  {
+   "out": 133,
+   "sim": 133,
+   "kind": "step",
+   "who": "M",
+   "x": 601.1894490758714,
+   "power": 0.5
+  },
+  {
+   "out": 150,
+   "sim": 150,
+   "kind": "wing_flap",
+   "who": "B"
+  },
+  {
+   "out": 164,
+   "sim": 164,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "claw_rake",
+   "x": 621.8571428571429,
+   "power": 1.1
+  },
+  {
+   "out": 168,
+   "sim": 166,
+   "kind": "step",
+   "who": "M",
+   "x": 607.0979499788955,
+   "power": 1.0
+  },
+  {
+   "out": 178,
+   "sim": 176,
+   "kind": "land",
+   "who": "B",
+   "x": 777.7944753013323,
+   "power": 0.7
+  },
+  {
+   "out": 178,
+   "sim": 176,
+   "kind": "skid",
+   "who": "B"
+  },
+  {
+   "out": 200,
+   "sim": 198,
+   "kind": "hit",
+   "who": "M",
+   "dfn": "B",
+   "sfx": "tail",
+   "x": 656.8742632612966,
+   "power": 1.3
+  },
+  {
+   "out": 205,
+   "sim": 200,
+   "kind": "step",
+   "who": "M",
+   "x": 653.366743199447,
+   "power": 1.0
+  },
+  {
+   "out": 212,
+   "sim": 207,
+   "kind": "step",
+   "who": "M",
+   "x": 616.7249709218379,
+   "power": 1.0
+  },
+  {
+   "out": 257,
+   "sim": 252,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "clack",
+   "x": 593.5580110497237,
+   "power": 0.8
+  },
+  {
+   "out": 259,
+   "sim": 254,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "stab",
+   "x": 597.7007299270073,
+   "power": 1.2
+  },
+  {
+   "out": 264,
+   "sim": 255,
+   "kind": "poison",
+   "who": "M"
+  },
+  {
+   "out": 267,
+   "sim": 258,
+   "kind": "hit",
+   "who": "M",
+   "dfn": "B",
+   "sfx": "tail",
+   "x": 621.9720670391062,
+   "power": 1.4
+  },
+  {
+   "out": 285,
+   "sim": 272,
+   "kind": "wall",
+   "who": "B",
+   "x": 796.8,
+   "power": 1.8
+  },
+  {
+   "out": 292,
+   "sim": 273,
+   "kind": "step",
+   "who": "M",
+   "x": 585.3689384636217,
+   "power": 1.0
+  },
+  {
+   "out": 297,
+   "sim": 278,
+   "kind": "step",
+   "who": "M",
+   "x": 603.1216961741521,
+   "power": 0.5
+  },
+  {
+   "out": 329,
+   "sim": 310,
+   "kind": "land",
+   "who": "B",
+   "x": 796.8,
+   "power": 0.4
+  },
+  {
+   "out": 340,
+   "sim": 321,
+   "kind": "step",
+   "who": "B",
+   "x": 774.4233073775313,
+   "power": 1.0
+  },
+  {
+   "out": 347,
+   "sim": 328,
+   "kind": "step",
+   "who": "B",
+   "x": 771.0878487642011,
+   "power": 1.0
+  },
+  {
+   "out": 356,
+   "sim": 337,
+   "kind": "leap",
+   "who": "M",
+   "power": 1.2
+  },
+  {
+   "out": 375,
+   "sim": 356,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "claw_rake",
+   "x": 635.8263157894737,
+   "power": 1.1
+  },
+  {
+   "out": 383,
+   "sim": 362,
+   "kind": "hit",
+   "who": "M",
+   "dfn": "B",
+   "sfx": "punch",
+   "x": 634.271812080537,
+   "power": 1.3
+  },
+  {
+   "out": 404,
+   "sim": 380,
+   "kind": "hit",
+   "who": "M",
+   "dfn": "B",
+   "sfx": "tail",
+   "x": 642.3719008264463,
+   "power": 1.3
+  },
+  {
+   "out": 423,
+   "sim": 396,
+   "kind": "land",
+   "who": "M",
+   "x": 627.2,
+   "power": 1.1
+  },
+  {
+   "out": 432,
+   "sim": 405,
+   "kind": "step",
+   "who": "M",
+   "x": 612.6144881442053,
+   "power": 0.5
+  },
+  {
+   "out": 443,
+   "sim": 416,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "catch",
+   "x": 584.4740740740741,
+   "power": 0.9
+  },
+  {
+   "out": 451,
+   "sim": 422,
+   "kind": "step",
+   "who": "M",
+   "x": 626.3975323513167,
+   "power": 0.5
+  },
+  {
+   "out": 457,
+   "sim": 428,
+   "kind": "slam",
+   "who": "M",
+   "x": 558.6459674976531,
+   "power": 1.8
+  },
+  {
+   "out": 470,
+   "sim": 435,
+   "kind": "step",
+   "who": "M",
+   "x": 604.7968462769002,
+   "power": 0.5
+  },
+  {
+   "out": 475,
+   "sim": 440,
+   "kind": "step",
+   "who": "M",
+   "x": 593.0779099468119,
+   "power": 0.5
+  },
+  {
+   "out": 493,
+   "sim": 458,
+   "kind": "rip",
+   "who": "M",
+   "x": 526.0175266262144,
+   "power": 1.8
+  },
+  {
+   "out": 508,
+   "sim": 465,
+   "kind": "scream",
+   "who": "B",
+   "power": 1.0
+  },
+  {
+   "out": 510,
+   "sim": 467,
+   "kind": "step",
+   "who": "M",
+   "x": 619.6773543842273,
+   "power": 1.0
+  },
+  {
+   "out": 516,
+   "sim": 473,
+   "kind": "thud",
+   "x": 471.6175266262147,
+   "power": 0.5
+  },
+  {
+   "out": 517,
+   "sim": 474,
+   "kind": "step",
+   "who": "M",
+   "x": 648.8528829930291,
+   "power": 1.0
+  },
+  {
+   "out": 524,
+   "sim": 481,
+   "kind": "step",
+   "who": "M",
+   "x": 668.6858990293457,
+   "power": 1.0
+  },
+  {
+   "out": 529,
+   "sim": 486,
+   "kind": "step",
+   "who": "M",
+   "x": 668.8859708905197,
+   "power": 0.5
+  },
+  {
+   "out": 530,
+   "sim": 487,
+   "kind": "step",
+   "who": "B",
+   "x": 479.13767752894995,
+   "power": 1.0
+  },
+  {
+   "out": 534,
+   "sim": 491,
+   "kind": "step",
+   "who": "M",
+   "x": 659.7617424468871,
+   "power": 0.5
+  },
+  {
+   "out": 545,
+   "sim": 502,
+   "kind": "step",
+   "who": "B",
+   "x": 468.35039313782477,
+   "power": 1.0
+  },
+  {
+   "out": 549,
+   "sim": 506,
+   "kind": "roar",
+   "who": "B",
+   "power": 0.8
+  },
+  {
+   "out": 550,
+   "sim": 507,
+   "kind": "step",
+   "who": "B",
+   "x": 486.90717993009997,
+   "power": 0.5
+  },
+  {
+   "out": 560,
+   "sim": 517,
+   "kind": "step",
+   "who": "M",
+   "x": 675.6416150355008,
+   "power": 0.5
+  },
+  {
+   "out": 581,
+   "sim": 538,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "claw_rake",
+   "x": 672.05,
+   "power": 1.0
+  },
+  {
+   "out": 588,
+   "sim": 542,
+   "kind": "hit",
+   "who": "M",
+   "dfn": "B",
+   "sfx": "punch",
+   "x": 587.3846153846154,
+   "power": 1.3
+  },
+  {
+   "out": 592,
+   "sim": 543,
+   "kind": "tear",
+   "who": "B",
+   "x": 520.841086224477,
+   "power": 1.2
+  },
+  {
+   "out": 612,
+   "sim": 563,
+   "kind": "step",
+   "who": "B",
+   "x": 343.3316160483893,
+   "power": 1.0
+  },
+  {
+   "out": 615,
+   "sim": 566,
+   "kind": "aura_on",
+   "who": "M"
+  },
+  {
+   "out": 617,
+   "sim": 568,
+   "kind": "step",
+   "who": "B",
+   "x": 364.7942558686078,
+   "power": 0.5
+  },
+  {
+   "out": 664,
+   "sim": 615,
+   "kind": "charge",
+   "who": "M"
+  },
+  {
+   "out": 689,
+   "sim": 640,
+   "kind": "hit",
+   "who": "B",
+   "dfn": "M",
+   "sfx": "boom",
+   "x": 646.6503496503497,
+   "power": 2.0
+  },
+  {
+   "out": 689,
+   "sim": 640,
+   "kind": "boom",
+   "who": "M",
+   "x": 605.244730703061,
+   "power": 2.2
+  }
+ ],
+ "dialogue": [
+  {
+   "who": "MERUEM",
+   "text": "Still standing. Show me more.",
+   "open_frame": 30,
+   "typed_frame": 70,
+   "close_frame": 90,
+   "open_s": 1.25,
+   "typed_s": 2.92,
+   "close_s": 3.75,
+   "chars_per_s": 18.0
+  },
+  {
+   "who": "BERU",
+   "text": "I'll tear you apart.",
+   "open_frame": 90,
+   "typed_frame": 117,
+   "close_frame": 130,
+   "open_s": 3.75,
+   "typed_s": 4.88,
+   "close_s": 5.42,
+   "chars_per_s": 18.461538461538463
+  },
+  {
+   "who": "MERUEM",
+   "text": "Poison. Clever. / I have read your pattern.",
+   "open_frame": 293,
+   "typed_frame": 344,
+   "close_frame": 357,
+   "open_s": 12.21,
+   "typed_s": 14.33,
+   "close_s": 14.88,
+   "chars_per_s": 19.2
+  },
+  {
+   "who": "BERU",
+   "text": "One arm... is enough.",
+   "open_frame": 521,
+   "typed_frame": 550,
+   "close_frame": 569,
+   "open_s": 21.71,
+   "typed_s": 22.92,
+   "close_s": 23.71,
+   "chars_per_s": 18.0
+  }
+ ],
+ "contacts": [
+  {
+   "frame": 164,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "el_a",
+   "overlap_px": 28,
+   "gap_px": 0.0,
+   "point": [
+    621.8571428571429,
+    1001.1071428571429
+   ],
+   "stop": 2,
+   "whiff": false
+  },
+  {
+   "frame": 198,
+   "who": "M",
+   "limb": "tail",
+   "target": "chest",
+   "overlap_px": 509,
+   "gap_px": 0.0,
+   "point": [
+    656.8742632612966,
+    1010.5756385068762
+   ],
+   "stop": 3,
+   "whiff": false
+  },
+  {
+   "frame": 252,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "wr_a",
+   "overlap_px": 181,
+   "gap_px": 0.0,
+   "point": [
+    593.5580110497237,
+    993.3922651933701
+   ],
+   "stop": 0,
+   "whiff": false
+  },
+  {
+   "frame": 254,
+   "who": "B",
+   "limb": "hd_b",
+   "target": "wr_a",
+   "overlap_px": 137,
+   "gap_px": 0.0,
+   "point": [
+    597.7007299270073,
+    995.0802919708029
+   ],
+   "stop": 4,
+   "whiff": false
+  },
+  {
+   "frame": 258,
+   "who": "M",
+   "limb": "tail",
+   "target": "chest",
+   "overlap_px": 179,
+   "gap_px": 0.0,
+   "point": [
+    621.9720670391062,
+    984.1452513966481
+   ],
+   "stop": 4,
+   "whiff": false
+  },
+  {
+   "frame": 356,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "chest",
+   "overlap_px": 190,
+   "gap_px": 0.0,
+   "point": [
+    635.8263157894737,
+    817.7631578947369
+   ],
+   "stop": 2,
+   "whiff": false
+  },
+  {
+   "frame": 362,
+   "who": "M",
+   "limb": "hd_b",
+   "target": "hc",
+   "overlap_px": 596,
+   "gap_px": 0.0,
+   "point": [
+    634.271812080537,
+    825.6828859060403
+   ],
+   "stop": 3,
+   "whiff": false
+  },
+  {
+   "frame": 380,
+   "who": "M",
+   "limb": "tail",
+   "target": "chest",
+   "overlap_px": 121,
+   "gap_px": 0.0,
+   "point": [
+    642.3719008264463,
+    847.9421487603306
+   ],
+   "stop": 3,
+   "whiff": false
+  },
+  {
+   "frame": 416,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 135,
+   "gap_px": 0.0,
+   "point": [
+    584.4740740740741,
+    1005.2518518518518
+   ],
+   "stop": 2,
+   "whiff": false
+  },
+  {
+   "frame": 417,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 135,
+   "gap_px": 0.0,
+   "point": [
+    585.6888888888889,
+    997.6962962962963
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 418,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 108,
+   "gap_px": 0.0,
+   "point": [
+    593.425925925926,
+    984.6018518518518
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 419,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 80,
+   "gap_px": 0.0,
+   "point": [
+    605.95,
+    972.5125
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 420,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 140,
+   "gap_px": 0.0,
+   "point": [
+    616.3428571428572,
+    985.8071428571428
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 421,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 847,
+   "gap_px": 0.0,
+   "point": [
+    620.6729634002361,
+    1020.7697756788666
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 422,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 886,
+   "gap_px": 0.0,
+   "point": [
+    621.9435665914222,
+    1021.1794582392777
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 423,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 142,
+   "gap_px": 0.0,
+   "point": [
+    620.2957746478874,
+    973.5915492957746
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 424,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 85,
+   "gap_px": 0.0,
+   "point": [
+    605.6470588235294,
+    971.9411764705883
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 425,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 129,
+   "gap_px": 0.0,
+   "point": [
+    583.7364341085271,
+    990.6744186046511
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 426,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 142,
+   "gap_px": 0.0,
+   "point": [
+    575.5281690140845,
+    1014.2183098591549
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 427,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 129,
+   "gap_px": 0.0,
+   "point": [
+    578.2790697674419,
+    1030.7984496124031
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 428,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 156,
+   "gap_px": 0.0,
+   "point": [
+    584.8012820512821,
+    1040.1089743589744
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 429,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 142,
+   "gap_px": 0.0,
+   "point": [
+    587.443661971831,
+    1042.0774647887324
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 430,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 147,
+   "gap_px": 0.0,
+   "point": [
+    586.8775510204082,
+    1042.469387755102
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 431,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 165,
+   "gap_px": 0.0,
+   "point": [
+    585.3757575757576,
+    1041.418181818182
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 432,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 182,
+   "gap_px": 0.0,
+   "point": [
+    583.1923076923077,
+    1038.7967032967033
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 433,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 139,
+   "gap_px": 0.0,
+   "point": [
+    579.3093525179856,
+    1032.2805755395684
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 434,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 136,
+   "gap_px": 0.0,
+   "point": [
+    577.5220588235294,
+    1025.6029411764705
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 435,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 136,
+   "gap_px": 0.0,
+   "point": [
+    576.3897058823529,
+    1021.5955882352941
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 436,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 146,
+   "gap_px": 0.0,
+   "point": [
+    576.1095890410959,
+    1018.3904109589041
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 437,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 144,
+   "gap_px": 0.0,
+   "point": [
+    575.9305555555555,
+    1016.4652777777778
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 438,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 141,
+   "gap_px": 0.0,
+   "point": [
+    576.0567375886525,
+    1015.4609929078014
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 439,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 131,
+   "gap_px": 0.0,
+   "point": [
+    575.4732824427481,
+    1015.4809160305343
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 440,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 138,
+   "gap_px": 0.0,
+   "point": [
+    575.5869565217391,
+    1016.0289855072464
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 441,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 135,
+   "gap_px": 0.0,
+   "point": [
+    575.4148148148148,
+    1016.2222222222222
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 442,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 131,
+   "gap_px": 0.0,
+   "point": [
+    575.3435114503817,
+    1016.8931297709923
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 443,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 135,
+   "gap_px": 0.0,
+   "point": [
+    575.4222222222222,
+    1017.0518518518519
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 444,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 132,
+   "gap_px": 0.0,
+   "point": [
+    575.4848484848485,
+    1017.2424242424242
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 445,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 131,
+   "gap_px": 0.0,
+   "point": [
+    575.2290076335878,
+    1017.4809160305343
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 446,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 132,
+   "gap_px": 0.0,
+   "point": [
+    575.5757575757576,
+    1017.469696969697
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 447,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 135,
+   "gap_px": 0.0,
+   "point": [
+    575.3555555555556,
+    1017.5037037037036
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 448,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 134,
+   "gap_px": 0.0,
+   "point": [
+    575.3283582089553,
+    1017.544776119403
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 449,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 144,
+   "gap_px": 0.0,
+   "point": [
+    574.9791666666666,
+    1017.8611111111111
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 450,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 144,
+   "gap_px": 0.0,
+   "point": [
+    574.9791666666666,
+    1017.8611111111111
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 451,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 141,
+   "gap_px": 0.0,
+   "point": [
+    574.8794326241135,
+    1017.9007092198582
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 452,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 142,
+   "gap_px": 0.0,
+   "point": [
+    574.8450704225352,
+    1017.9295774647887
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 453,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 137,
+   "gap_px": 0.0,
+   "point": [
+    575.1970802919708,
+    1018.8832116788321
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 454,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 134,
+   "gap_px": 0.0,
+   "point": [
+    577.276119402985,
+    1023.6865671641791
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 455,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 181,
+   "gap_px": 0.0,
+   "point": [
+    586.121546961326,
+    1037.1823204419888
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 456,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 367,
+   "gap_px": 0.0,
+   "point": [
+    603.9945504087193,
+    1055.2970027247957
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 457,
+   "who": "B",
+   "limb": "hd_a",
+   "target": "hd_b",
+   "overlap_px": 654,
+   "gap_px": 0.0,
+   "point": [
+    613.6177370030581,
+    1059.290519877676
+   ],
+   "stop": 0,
+   "whiff": true
+  },
+  {
+   "frame": 538,
+   "who": "B",
+   "limb": "hd_b",
+   "target": "hc",
+   "overlap_px": 160,
+   "gap_px": 0.0,
+   "point": [
+    672.05,
+    992.59375
+   ],
+   "stop": 3,
+   "whiff": false
+  },
+  {
+   "frame": 542,
+   "who": "M",
+   "limb": "hd_b",
+   "target": "chest",
+   "overlap_px": 39,
+   "gap_px": 0.0,
+   "point": [
+    587.3846153846154,
+    1009.0
+   ],
+   "stop": 3,
+   "whiff": false
+  },
+  {
+   "frame": 640,
+   "who": "B",
+   "limb": "chest",
+   "target": "hd_b",
+   "overlap_px": 143,
+   "gap_px": 0.0,
+   "point": [
+    646.6503496503497,
+    1044.0839160839162
+   ],
+   "stop": 5,
+   "whiff": false
+  }
+ ],
+ "cuts": [
+  0,
+  112,
+  158,
+  170,
+  186,
+  206,
+  244,
+  264,
+  271,
+  286,
+  330,
+  352,
+  366,
+  392,
+  414,
+  470,
+  518,
+  534,
+  550,
+  570,
+  630,
+  640
+ ],
+ "flash": [
+  [
+   165,
+   "white"
+  ],
+  [
+   201,
+   "white"
+  ],
+  [
+   268,
+   "white"
+  ],
+  [
+   286,
+   "invert"
+  ],
+  [
+   384,
+   "white"
+  ],
+  [
+   405,
+   "white"
+  ],
+  [
+   458,
+   "invert"
+  ],
+  [
+   494,
+   "invert"
+  ],
+  [
+   589,
+   "white"
+  ],
+  [
+   690,
+   "invert"
+  ]
+ ],
+ "frames": 720,
+ "visible": [
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "B": true,
+   "M": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  },
+  {
+   "M": true,
+   "B": true
+  }
+ ],
+ "cam": [
+  [
+   159,
+   773,
+   3
+  ],
+  [
+   159,
+   773,
+   3
+  ],
+  [
+   159,
+   773,
+   3
+  ],
+  [
+   159,
+   773,
+   3
+  ],
+  [
+   159,
+   773,
+   3
+  ],
+  [
+   158,
+   773,
+   3
+  ],
+  [
+   158,
+   773,
+   3
+  ],
+  [
+   157,
+   773,
+   3
+  ],
+  [
+   157,
+   773,
+   3
+  ],
+  [
+   156,
+   773,
+   3
+  ],
+  [
+   156,
+   773,
+   3
+  ],
+  [
+   155,
+   773,
+   3
+  ],
+  [
+   154,
+   773,
+   3
+  ],
+  [
+   153,
+   773,
+   3
+  ],
+  [
+   152,
+   773,
+   3
+  ],
+  [
+   151,
+   773,
+   3
+  ],
+  [
+   150,
+   773,
+   3
+  ],
+  [
+   149,
+   773,
+   3
+  ],
+  [
+   148,
+   773,
+   3
+  ],
+  [
+   148,
+   773,
+   3
+  ],
+  [
+   148,
+   773,
+   3
+  ],
+  [
+   147,
+   773,
+   3
+  ],
+  [
+   147,
+   773,
+   3
+  ],
+  [
+   147,
+   773,
+   3
+  ],
+  [
+   146,
+   773,
+   3
+  ],
+  [
+   146,
+   773,
+   3
+  ],
+  [
+   145,
+   773,
+   3
+  ],
+  [
+   144,
+   773,
+   3
+  ],
+  [
+   143,
+   773,
+   3
+  ],
+  [
+   142,
+   773,
+   3
+  ],
+  [
+   141,
+   773,
+   3
+  ],
+  [
+   141,
+   773,
+   3
+  ],
+  [
+   140,
+   773,
+   3
+  ],
+  [
+   140,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   137,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   137,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   137,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   135,
+   773,
+   3
+  ],
+  [
+   134,
+   773,
+   3
+  ],
+  [
+   133,
+   773,
+   3
+  ],
+  [
+   132,
+   773,
+   3
+  ],
+  [
+   132,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   131,
+   773,
+   3
+  ],
+  [
+   132,
+   773,
+   3
+  ],
+  [
+   133,
+   773,
+   3
+  ],
+  [
+   135,
+   773,
+   3
+  ],
+  [
+   136,
+   773,
+   3
+  ],
+  [
+   137,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   138,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   139,
+   773,
+   3
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   2,
+   606,
+   2
+  ],
+  [
+   4,
+   606,
+   2
+  ],
+  [
+   5,
+   606,
+   2
+  ],
+  [
+   6,
+   606,
+   2
+  ],
+  [
+   7,
+   606,
+   2
+  ],
+  [
+   7,
+   606,
+   2
+  ],
+  [
+   6,
+   606,
+   2
+  ],
+  [
+   6,
+   606,
+   2
+  ],
+  [
+   5,
+   606,
+   2
+  ],
+  [
+   4,
+   606,
+   2
+  ],
+  [
+   3,
+   606,
+   2
+  ],
+  [
+   2,
+   606,
+   2
+  ],
+  [
+   2,
+   606,
+   2
+  ],
+  [
+   1,
+   606,
+   2
+  ],
+  [
+   1,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   0,
+   606,
+   2
+  ],
+  [
+   174,
+   717,
+   3
+  ],
+  [
+   175,
+   720,
+   3
+  ],
+  [
+   179,
+   729,
+   3
+  ],
+  [
+   190,
+   740,
+   3
+  ],
+  [
+   209,
+   750,
+   3
+  ],
+  [
+   234,
+   760,
+   3
+  ],
+  [
+   260,
+   767,
+   3
+  ],
+  [
+   260,
+   767,
+   3
+  ],
+  [
+   260,
+   767,
+   3
+  ],
+  [
+   286,
+   773,
+   3
+  ],
+  [
+   311,
+   776,
+   3
+  ],
+  [
+   331,
+   779,
+   3
+  ],
+  [
+   345,
+   780,
+   3
+  ],
+  [
+   356,
+   781,
+   3
+  ],
+  [
+   210,
+   606,
+   2
+  ],
+  [
+   210,
+   606,
+   2
+  ],
+  [
+   209,
+   606,
+   2
+  ],
+  [
+   208,
+   606,
+   2
+  ],
+  [
+   207,
+   606,
+   2
+  ],
+  [
+   206,
+   606,
+   2
+  ],
+  [
+   207,
+   606,
+   2
+  ],
+  [
+   210,
+   606,
+   2
+  ],
+  [
+   213,
+   606,
+   2
+  ],
+  [
+   217,
+   606,
+   2
+  ],
+  [
+   220,
+   606,
+   2
+  ],
+  [
+   223,
+   606,
+   2
+  ],
+  [
+   225,
+   606,
+   2
+  ],
+  [
+   227,
+   606,
+   2
+  ],
+  [
+   228,
+   606,
+   2
+  ],
+  [
+   228,
+   606,
+   2
+  ],
+  [
+   383,
+   776,
+   3
+  ],
+  [
+   384,
+   776,
+   3
+  ],
+  [
+   387,
+   776,
+   3
+  ],
+  [
+   391,
+   776,
+   3
+  ],
+  [
+   394,
+   776,
+   3
+  ],
+  [
+   398,
+   776,
+   3
+  ],
+  [
+   400,
+   776,
+   3
+  ],
+  [
+   402,
+   776,
+   3
+  ],
+  [
+   403,
+   776,
+   3
+  ],
+  [
+   404,
+   776,
+   3
+  ],
+  [
+   403,
+   776,
+   3
+  ],
+  [
+   400,
+   776,
+   3
+  ],
+  [
+   397,
+   776,
+   3
+  ],
+  [
+   397,
+   776,
+   3
+  ],
+  [
+   397,
+   776,
+   3
+  ],
+  [
+   397,
+   776,
+   3
+  ],
+  [
+   391,
+   776,
+   3
+  ],
+  [
+   387,
+   776,
+   3
+  ],
+  [
+   385,
+   776,
+   3
+  ],
+  [
+   385,
+   776,
+   3
+  ],
+  [
+   387,
+   776,
+   3
+  ],
+  [
+   389,
+   776,
+   3
+  ],
+  [
+   391,
+   776,
+   3
+  ],
+  [
+   250,
+   606,
+   2
+  ],
+  [
+   251,
+   606,
+   2
+  ],
+  [
+   252,
+   606,
+   2
+  ],
+  [
+   254,
+   606,
+   2
+  ],
+  [
+   256,
+   606,
+   2
+  ],
+  [
+   258,
+   606,
+   2
+  ],
+  [
+   259,
+   606,
+   2
+  ],
+  [
+   260,
+   606,
+   2
+  ],
+  [
+   260,
+   606,
+   2
+  ],
+  [
+   259,
+   606,
+   2
+  ],
+  [
+   257,
+   606,
+   2
+  ],
+  [
+   256,
+   606,
+   2
+  ],
+  [
+   254,
+   606,
+   2
+  ],
+  [
+   254,
+   606,
+   2
+  ],
+  [
+   255,
+   606,
+   2
+  ],
+  [
+   258,
+   606,
+   2
+  ],
+  [
+   258,
+   606,
+   2
+  ],
+  [
+   259,
+   606,
+   2
+  ],
+  [
+   260,
+   606,
+   2
+  ],
+  [
+   259,
+   606,
+   2
+  ],
+  [
+   257,
+   606,
+   2
+  ],
+  [
+   253,
+   606,
+   2
+  ],
+  [
+   250,
+   606,
+   2
+  ],
+  [
+   247,
+   606,
+   2
+  ],
+  [
+   242,
+   606,
+   2
+  ],
+  [
+   234,
+   606,
+   2
+  ],
+  [
+   225,
+   606,
+   2
+  ],
+  [
+   215,
+   606,
+   2
+  ],
+  [
+   204,
+   606,
+   2
+  ],
+  [
+   188,
+   606,
+   2
+  ],
+  [
+   171,
+   606,
+   2
+  ],
+  [
+   155,
+   606,
+   2
+  ],
+  [
+   139,
+   606,
+   2
+  ],
+  [
+   126,
+   606,
+   2
+  ],
+  [
+   115,
+   606,
+   2
+  ],
+  [
+   106,
+   606,
+   2
+  ],
+  [
+   101,
+   606,
+   2
+  ],
+  [
+   97,
+   606,
+   2
+  ],
+  [
+   254,
+   726,
+   3
+  ],
+  [
+   254,
+   726,
+   3
+  ],
+  [
+   253,
+   726,
+   3
+  ],
+  [
+   252,
+   728,
+   3
+  ],
+  [
+   249,
+   734,
+   3
+  ],
+  [
+   248,
+   743,
+   3
+  ],
+  [
+   249,
+   751,
+   3
+  ],
+  [
+   252,
+   759,
+   3
+  ],
+  [
+   255,
+   765,
+   3
+  ],
+  [
+   254,
+   770,
+   3
+  ],
+  [
+   250,
+   773,
+   3
+  ],
+  [
+   250,
+   773,
+   3
+  ],
+  [
+   250,
+   773,
+   3
+  ],
+  [
+   250,
+   773,
+   3
+  ],
+  [
+   250,
+   773,
+   3
+  ],
+  [
+   246,
+   776,
+   3
+  ],
+  [
+   244,
+   777,
+   3
+  ],
+  [
+   248,
+   777,
+   3
+  ],
+  [
+   257,
+   777,
+   3
+  ],
+  [
+   257,
+   777,
+   3
+  ],
+  [
+   257,
+   777,
+   3
+  ],
+  [
+   257,
+   777,
+   3
+  ],
+  [
+   257,
+   777,
+   3
+  ],
+  [
+   269,
+   777,
+   3
+  ],
+  [
+   285,
+   777,
+   3
+  ],
+  [
+   302,
+   777,
+   3
+  ],
+  [
+   319,
+   777,
+   3
+  ],
+  [
+   335,
+   776,
+   3
+  ],
+  [
+   211,
+   606,
+   2
+  ],
+  [
+   212,
+   606,
+   2
+  ],
+  [
+   215,
+   606,
+   2
+  ],
+  [
+   218,
+   606,
+   2
+  ],
+  [
+   220,
+   606,
+   2
+  ],
+  [
+   224,
+   606,
+   2
+  ],
+  [
+   227,
+   606,
+   2
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   556,
+   850,
+   4
+  ],
+  [
+   555,
+   850,
+   4
+  ],
+  [
+   555,
+   850,
+   4
+  ],
+  [
+   554,
+   850,
+   4
+  ],
+  [
+   554,
+   850,
+   4
+  ],
+  [
+   553,
+   850,
+   4
+  ],
+  [
+   553,
+   850,
+   4
+  ],
+  [
+   553,
+   850,
+   4
+  ],
+  [
+   553,
+   850,
+   4
+  ],
+  [
+   553,
+   850,
+   4
+  ],
+  [
+   554,
+   850,
+   4
+  ],
+  [
+   389,
+   776,
+   3
+  ],
+  [
+   390,
+   776,
+   3
+  ],
+  [
+   391,
+   776,
+   3
+  ],
+  [
+   392,
+   776,
+   3
+  ],
+  [
+   393,
+   776,
+   3
+  ],
+  [
+   394,
+   776,
+   3
+  ],
+  [
+   395,
+   776,
+   3
+  ],
+  [
+   395,
+   776,
+   3
+  ],
+  [
+   395,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   396,
+   776,
+   3
+  ],
+  [
+   395,
+   776,
+   3
+  ],
+  [
+   393,
+   776,
+   3
+  ],
+  [
+   389,
+   776,
+   3
+  ],
+  [
+   385,
+   776,
+   3
+  ],
+  [
+   380,
+   776,
+   3
+  ],
+  [
+   376,
+   776,
+   3
+  ],
+  [
+   373,
+   776,
+   3
+  ],
+  [
+   370,
+   776,
+   3
+  ],
+  [
+   369,
+   776,
+   3
+  ],
+  [
+   368,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   367,
+   776,
+   3
+  ],
+  [
+   366,
+   776,
+   3
+  ],
+  [
+   366,
+   776,
+   3
+  ],
+  [
+   366,
+   776,
+   3
+  ],
+  [
+   366,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   365,
+   776,
+   3
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   201,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   202,
+   606,
+   2
+  ],
+  [
+   203,
+   606,
+   2
+  ],
+  [
+   204,
+   606,
+   2
+  ],
+  [
+   206,
+   606,
+   2
+  ],
+  [
+   209,
+   606,
+   2
+  ],
+  [
+   211,
+   606,
+   2
+  ],
+  [
+   213,
+   606,
+   2
+  ],
+  [
+   215,
+   606,
+   2
+  ],
+  [
+   216,
+   606,
+   2
+  ],
+  [
+   217,
+   606,
+   2
+  ],
+  [
+   219,
+   606,
+   2
+  ],
+  [
+   220,
+   606,
+   2
+  ],
+  [
+   222,
+   606,
+   2
+  ],
+  [
+   225,
+   606,
+   2
+  ],
+  [
+   400,
+   698,
+   3
+  ],
+  [
+   401,
+   698,
+   3
+  ],
+  [
+   403,
+   700,
+   3
+  ],
+  [
+   402,
+   703,
+   3
+  ],
+  [
+   398,
+   706,
+   3
+  ],
+  [
+   398,
+   706,
+   3
+  ],
+  [
+   398,
+   706,
+   3
+  ],
+  [
+   392,
+   710,
+   3
+  ],
+  [
+   382,
+   715,
+   3
+  ],
+  [
+   372,
+   722,
+   3
+  ],
+  [
+   358,
+   726,
+   3
+  ],
+  [
+   342,
+   731,
+   3
+  ],
+  [
+   325,
+   736,
+   3
+  ],
+  [
+   325,
+   736,
+   3
+  ],
+  [
+   325,
+   736,
+   3
+  ],
+  [
+   325,
+   736,
+   3
+  ],
+  [
+   308,
+   741,
+   3
+  ],
+  [
+   290,
+   746,
+   3
+  ],
+  [
+   274,
+   750,
+   3
+  ],
+  [
+   71,
+   606,
+   2
+  ],
+  [
+   71,
+   606,
+   2
+  ],
+  [
+   71,
+   606,
+   2
+  ],
+  [
+   73,
+   606,
+   2
+  ],
+  [
+   75,
+   606,
+   2
+  ],
+  [
+   78,
+   606,
+   2
+  ],
+  [
+   81,
+   606,
+   2
+  ],
+  [
+   84,
+   606,
+   2
+  ],
+  [
+   89,
+   606,
+   2
+  ],
+  [
+   96,
+   606,
+   2
+  ],
+  [
+   106,
+   606,
+   2
+  ],
+  [
+   117,
+   606,
+   2
+  ],
+  [
+   129,
+   606,
+   2
+  ],
+  [
+   140,
+   606,
+   2
+  ],
+  [
+   150,
+   606,
+   2
+  ],
+  [
+   150,
+   606,
+   2
+  ],
+  [
+   150,
+   606,
+   2
+  ],
+  [
+   150,
+   606,
+   2
+  ],
+  [
+   158,
+   606,
+   2
+  ],
+  [
+   164,
+   606,
+   2
+  ],
+  [
+   170,
+   606,
+   2
+  ],
+  [
+   177,
+   606,
+   2
+  ],
+  [
+   185,
+   606,
+   2
+  ],
+  [
+   192,
+   606,
+   2
+  ],
+  [
+   198,
+   606,
+   2
+  ],
+  [
+   203,
+   606,
+   2
+  ],
+  [
+   209,
+   606,
+   2
+  ],
+  [
+   215,
+   606,
+   2
+  ],
+  [
+   220,
+   606,
+   2
+  ],
+  [
+   389,
+   776,
+   3
+  ],
+  [
+   389,
+   776,
+   3
+  ],
+  [
+   386,
+   776,
+   3
+  ],
+  [
+   381,
+   776,
+   3
+  ],
+  [
+   373,
+   776,
+   3
+  ],
+  [
+   362,
+   776,
+   3
+  ],
+  [
+   351,
+   776,
+   3
+  ],
+  [
+   340,
+   776,
+   3
+  ],
+  [
+   329,
+   776,
+   3
+  ],
+  [
+   316,
+   776,
+   3
+  ],
+  [
+   299,
+   776,
+   3
+  ],
+  [
+   282,
+   776,
+   3
+  ],
+  [
+   267,
+   776,
+   3
+  ],
+  [
+   255,
+   776,
+   3
+  ],
+  [
+   247,
+   776,
+   3
+  ],
+  [
+   242,
+   776,
+   3
+  ],
+  [
+   239,
+   776,
+   3
+  ],
+  [
+   237,
+   776,
+   3
+  ],
+  [
+   235,
+   776,
+   3
+  ],
+  [
+   232,
+   776,
+   3
+  ],
+  [
+   228,
+   776,
+   3
+  ],
+  [
+   225,
+   776,
+   3
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   303,
+   853,
+   4
+  ],
+  [
+   304,
+   853,
+   4
+  ],
+  [
+   306,
+   853,
+   4
+  ],
+  [
+   310,
+   853,
+   4
+  ],
+  [
+   317,
+   853,
+   4
+  ],
+  [
+   325,
+   853,
+   4
+  ],
+  [
+   333,
+   853,
+   4
+  ],
+  [
+   335,
+   853,
+   4
+  ],
+  [
+   331,
+   853,
+   4
+  ],
+  [
+   328,
+   853,
+   4
+  ],
+  [
+   325,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   323,
+   853,
+   4
+  ],
+  [
+   323,
+   853,
+   4
+  ],
+  [
+   322,
+   853,
+   4
+  ],
+  [
+   322,
+   853,
+   4
+  ],
+  [
+   321,
+   853,
+   4
+  ],
+  [
+   320,
+   853,
+   4
+  ],
+  [
+   319,
+   853,
+   4
+  ],
+  [
+   318,
+   853,
+   4
+  ],
+  [
+   316,
+   853,
+   4
+  ],
+  [
+   316,
+   853,
+   4
+  ],
+  [
+   315,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   313,
+   853,
+   4
+  ],
+  [
+   314,
+   853,
+   4
+  ],
+  [
+   317,
+   853,
+   4
+  ],
+  [
+   324,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   326,
+   853,
+   4
+  ],
+  [
+   325,
+   853,
+   4
+  ],
+  [
+   321,
+   853,
+   4
+  ],
+  [
+   316,
+   853,
+   4
+  ],
+  [
+   310,
+   853,
+   4
+  ],
+  [
+   305,
+   853,
+   4
+  ],
+  [
+   299,
+   853,
+   4
+  ],
+  [
+   295,
+   853,
+   4
+  ],
+  [
+   291,
+   853,
+   4
+  ],
+  [
+   288,
+   853,
+   4
+  ],
+  [
+   286,
+   853,
+   4
+  ],
+  [
+   285,
+   853,
+   4
+  ],
+  [
+   222,
+   776,
+   3
+  ],
+  [
+   223,
+   776,
+   3
+  ],
+  [
+   225,
+   776,
+   3
+  ],
+  [
+   228,
+   776,
+   3
+  ],
+  [
+   231,
+   776,
+   3
+  ],
+  [
+   233,
+   776,
+   3
+  ],
+  [
+   235,
+   776,
+   3
+  ],
+  [
+   237,
+   776,
+   3
+  ],
+  [
+   239,
+   776,
+   3
+  ],
+  [
+   240,
+   776,
+   3
+  ],
+  [
+   241,
+   776,
+   3
+  ],
+  [
+   242,
+   776,
+   3
+  ],
+  [
+   243,
+   776,
+   3
+  ],
+  [
+   245,
+   776,
+   3
+  ],
+  [
+   246,
+   776,
+   3
+  ],
+  [
+   247,
+   776,
+   3
+  ],
+  [
+   249,
+   776,
+   3
+  ],
+  [
+   250,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   252,
+   776,
+   3
+  ],
+  [
+   253,
+   776,
+   3
+  ],
+  [
+   254,
+   776,
+   3
+  ],
+  [
+   255,
+   776,
+   3
+  ],
+  [
+   255,
+   776,
+   3
+  ],
+  [
+   256,
+   776,
+   3
+  ],
+  [
+   257,
+   776,
+   3
+  ],
+  [
+   96,
+   606,
+   2
+  ],
+  [
+   96,
+   606,
+   2
+  ],
+  [
+   96,
+   606,
+   2
+  ],
+  [
+   96,
+   606,
+   2
+  ],
+  [
+   97,
+   606,
+   2
+  ],
+  [
+   101,
+   606,
+   2
+  ],
+  [
+   109,
+   606,
+   2
+  ],
+  [
+   119,
+   606,
+   2
+  ],
+  [
+   127,
+   606,
+   2
+  ],
+  [
+   133,
+   606,
+   2
+  ],
+  [
+   134,
+   606,
+   2
+  ],
+  [
+   131,
+   606,
+   2
+  ],
+  [
+   125,
+   606,
+   2
+  ],
+  [
+   119,
+   606,
+   2
+  ],
+  [
+   112,
+   606,
+   2
+  ],
+  [
+   106,
+   606,
+   2
+  ],
+  [
+   247,
+   776,
+   3
+  ],
+  [
+   247,
+   776,
+   3
+  ],
+  [
+   249,
+   776,
+   3
+  ],
+  [
+   255,
+   776,
+   3
+  ],
+  [
+   262,
+   776,
+   3
+  ],
+  [
+   262,
+   776,
+   3
+  ],
+  [
+   262,
+   776,
+   3
+  ],
+  [
+   262,
+   776,
+   3
+  ],
+  [
+   270,
+   776,
+   3
+  ],
+  [
+   275,
+   776,
+   3
+  ],
+  [
+   275,
+   776,
+   3
+  ],
+  [
+   273,
+   776,
+   3
+  ],
+  [
+   273,
+   776,
+   3
+  ],
+  [
+   273,
+   776,
+   3
+  ],
+  [
+   273,
+   776,
+   3
+  ],
+  [
+   270,
+   776,
+   3
+  ],
+  [
+   262,
+   776,
+   3
+  ],
+  [
+   251,
+   776,
+   3
+  ],
+  [
+   240,
+   776,
+   3
+  ],
+  [
+   230,
+   776,
+   3
+  ],
+  [
+   223,
+   776,
+   3
+  ],
+  [
+   218,
+   776,
+   3
+  ],
+  [
+   45,
+   606,
+   2
+  ],
+  [
+   45,
+   606,
+   2
+  ],
+  [
+   44,
+   606,
+   2
+  ],
+  [
+   43,
+   606,
+   2
+  ],
+  [
+   41,
+   606,
+   2
+  ],
+  [
+   40,
+   606,
+   2
+  ],
+  [
+   40,
+   606,
+   2
+  ],
+  [
+   39,
+   606,
+   2
+  ],
+  [
+   39,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   39,
+   606,
+   2
+  ],
+  [
+   39,
+   606,
+   2
+  ],
+  [
+   39,
+   606,
+   2
+  ],
+  [
+   38,
+   606,
+   2
+  ],
+  [
+   37,
+   606,
+   2
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   192,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   193,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   194,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   195,
+   776,
+   3
+  ],
+  [
+   196,
+   776,
+   3
+  ],
+  [
+   196,
+   776,
+   3
+  ],
+  [
+   196,
+   773,
+   3
+  ],
+  [
+   196,
+   773,
+   3
+  ],
+  [
+   194,
+   773,
+   3
+  ],
+  [
+   193,
+   773,
+   3
+  ],
+  [
+   192,
+   773,
+   3
+  ],
+  [
+   195,
+   773,
+   3
+  ],
+  [
+   203,
+   773,
+   3
+  ],
+  [
+   214,
+   773,
+   3
+  ],
+  [
+   226,
+   773,
+   3
+  ],
+  [
+   239,
+   773,
+   3
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   110,
+   606,
+   2
+  ],
+  [
+   111,
+   606,
+   2
+  ],
+  [
+   111,
+   606,
+   2
+  ],
+  [
+   112,
+   606,
+   2
+  ],
+  [
+   113,
+   606,
+   2
+  ],
+  [
+   115,
+   606,
+   2
+  ],
+  [
+   116,
+   606,
+   2
+  ],
+  [
+   117,
+   606,
+   2
+  ],
+  [
+   118,
+   606,
+   2
+  ],
+  [
+   119,
+   606,
+   2
+  ],
+  [
+   120,
+   606,
+   2
+  ],
+  [
+   121,
+   606,
+   2
+  ],
+  [
+   122,
+   606,
+   2
+  ],
+  [
+   122,
+   606,
+   2
+  ],
+  [
+   123,
+   606,
+   2
+  ],
+  [
+   124,
+   606,
+   2
+  ],
+  [
+   125,
+   606,
+   2
+  ],
+  [
+   126,
+   606,
+   2
+  ],
+  [
+   127,
+   606,
+   2
+  ],
+  [
+   128,
+   606,
+   2
+  ],
+  [
+   129,
+   606,
+   2
+  ],
+  [
+   130,
+   606,
+   2
+  ],
+  [
+   131,
+   606,
+   2
+  ],
+  [
+   132,
+   606,
+   2
+  ],
+  [
+   133,
+   606,
+   2
+  ]
+ ],
+ "scene1_world_loaded": true
+}
