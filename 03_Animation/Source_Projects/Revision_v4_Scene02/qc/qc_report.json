@@ -1,0 +1,306 @@
+{
+ "rows": [
+  {
+   "name": "scene02 text: 1920x1080, 24 fps, 720 frames (30.0 s)",
+   "ok": true,
+   "detail": "1920x1080 24/1 720 frames"
+  },
+  {
+   "name": "scene02 text_audio: 1920x1080, 24 fps, 720 frames (30.0 s)",
+   "ok": true,
+   "detail": "1920x1080 24/1 720 frames"
+  },
+  {
+   "name": "scene02 text_audio: has 48 kHz stereo audio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scene02 clean: 1920x1080, 24 fps, 720 frames (30.0 s)",
+   "ok": true,
+   "detail": "1920x1080 24/1 720 frames"
+  },
+  {
+   "name": "scene02 clean_audio: 1920x1080, 24 fps, 720 frames (30.0 s)",
+   "ok": true,
+   "detail": "1920x1080 24/1 720 frames"
+  },
+  {
+   "name": "scene02 clean_audio: has 48 kHz stereo audio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scene02 no black or blank frames",
+   "ok": true,
+   "detail": "min mean 60, min std 13"
+  },
+  {
+   "name": "scene02 text and clean videos differ only inside one dialogue band",
+   "ok": true,
+   "detail": "differences confined to rows 6-50 of 270 (17% of frame height)"
+  },
+  {
+   "name": "scene02 clean version has no on-screen text",
+   "ok": true,
+   "detail": "212 of 720 frames carry a dialogue box in the text version"
+  },
+  {
+   "name": "scene02 f164 B hd_a->el_a really touches",
+   "ok": true,
+   "detail": "28 px overlap"
+  },
+  {
+   "name": "scene02 f198 M tail->chest really touches",
+   "ok": true,
+   "detail": "509 px overlap"
+  },
+  {
+   "name": "scene02 f252 B hd_a->wr_a really touches",
+   "ok": true,
+   "detail": "181 px overlap"
+  },
+  {
+   "name": "scene02 f254 B hd_b->wr_a really touches",
+   "ok": true,
+   "detail": "137 px overlap"
+  },
+  {
+   "name": "scene02 f258 M tail->chest really touches",
+   "ok": true,
+   "detail": "179 px overlap"
+  },
+  {
+   "name": "scene02 f356 B hd_a->chest really touches",
+   "ok": true,
+   "detail": "190 px overlap"
+  },
+  {
+   "name": "scene02 f362 M hd_b->hc really touches",
+   "ok": true,
+   "detail": "596 px overlap"
+  },
+  {
+   "name": "scene02 f380 M tail->chest really touches",
+   "ok": true,
+   "detail": "121 px overlap"
+  },
+  {
+   "name": "scene02 f416 B hd_a->hd_b really touches",
+   "ok": true,
+   "detail": "135 px overlap (hand-on-hand parry: small sprites, threshold 8)"
+  },
+  {
+   "name": "scene02 f538 B hd_b->hc really touches",
+   "ok": true,
+   "detail": "160 px overlap"
+  },
+  {
+   "name": "scene02 f542 M hd_b->chest really touches",
+   "ok": true,
+   "detail": "39 px overlap"
+  },
+  {
+   "name": "scene02 f640 B chest->hd_b really touches",
+   "ok": true,
+   "detail": "143 px overlap"
+  },
+  {
+   "name": "scene02 camera never jumps inside a shot",
+   "ok": true,
+   "detail": "max 27 view px/frame at output frame 164 (cuts at shot changes are intentional: 21)"
+  },
+  {
+   "name": "scene02 zoom is a whole number",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scene02 empty establishing shot lasts at most 1.5 s",
+   "ok": true,
+   "detail": "opening street shot: 0 frames before the first fighter is framed"
+  },
+  {
+   "name": "scene02 someone is on screen head-to-hip in every frame after that",
+   "ok": true,
+   "detail": "0 frames without: []"
+  },
+  {
+   "name": "scene02 M no teleport (nothing moves more than 1.6 m in one frame)",
+   "ok": true,
+   "detail": "max 0.59 m/frame"
+  },
+  {
+   "name": "scene02 B no teleport (nothing moves more than 1.6 m in one frame)",
+   "ok": true,
+   "detail": "max 1.56 m/frame"
+  },
+  {
+   "name": "scene02 Meruem tail segments keep their length",
+   "ok": true,
+   "detail": "0.000 units"
+  },
+  {
+   "name": "scene02 tail stays above the street",
+   "ok": true,
+   "detail": "4.0 units below ground line"
+  },
+  {
+   "name": "scene02 Beru never shows more than two eyes",
+   "ok": true,
+   "detail": "two eyes in 83 of 111 sampled frames (every 6th)"
+  },
+  {
+   "name": "scene02 tail strike f198: base moves first, then middle, then tip",
+   "ok": true,
+   "detail": "frame of fastest turn, base/mid/tip, relative to contact: [-7, -6, -5]"
+  },
+  {
+   "name": "scene02 tail strike f258: base moves first, then middle, then tip",
+   "ok": true,
+   "detail": "frame of fastest turn, base/mid/tip, relative to contact: [-7, -6, -5]"
+  },
+  {
+   "name": "scene02 tail strike f380: base moves first, then middle, then tip",
+   "ok": true,
+   "detail": "frame of fastest turn, base/mid/tip, relative to contact: [-7, -6, -5]"
+  },
+  {
+   "name": "scene02 Beru right forearm stays severed from f458 to the end (no re-attach)",
+   "ok": true,
+   "detail": "severed from sim frame 458"
+  },
+  {
+   "name": "scene02 far wing tear starts ~f543 and never heals",
+   "ok": true,
+   "detail": "tear from sim frame 543"
+  },
+  {
+   "name": "scene02 shadow regeneration capped at 50%",
+   "ok": true,
+   "detail": "max 0.50"
+  },
+  {
+   "name": "scene02 wounds persist for Beru (all t0 inside the scene, none removed)",
+   "ok": true,
+   "detail": "12 wounds"
+  },
+  {
+   "name": "scene02 wounds persist for Meruem (all t0 inside the scene, none removed)",
+   "ok": true,
+   "detail": "5 wounds"
+  },
+  {
+   "name": "scene02 Meruem has puncture + spreading veins on forearm from f254",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scene02 severed forearm exists as a prop and rests on the road",
+   "ok": true,
+   "detail": "y offsets from road (m): [np.float64(-0.45)]"
+  },
+  {
+   "name": "scene02 Beru starts with the Scene 1 wounds unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "scene02 loaded the saved Scene 1 street (no redrawn world)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every real hit spawns a PixelFX effect on its own sim frame",
+   "ok": true,
+   "detail": "12 real hits, 47 effects; hits without one: []"
+  },
+  {
+   "name": "Rage Blast gather plays on 25 consecutive frames (615-639)",
+   "ok": true,
+   "detail": "25 frames"
+  },
+  {
+   "name": "Rage Blast release starts on the contact frame 640",
+   "ok": true,
+   "detail": "[640]"
+  },
+  {
+   "name": "world damage layer: Scene 1 cracks/craters/blood still present in Scene 2",
+   "ok": true,
+   "detail": "100.0% of 3703 Scene 1 damage pixels"
+  },
+  {
+   "name": "building layer: Scene 2 only adds damage to the Scene 1 buildings, never redraws them",
+   "ok": true,
+   "detail": "0.5% of building-layer pixels differ (new Scene 2 holes/damage)"
+  },
+  {
+   "name": "both worlds are the same size",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: cues identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: dialogue identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: contacts identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: cuts identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: flash identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: frames identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 keeps V3 choreography: visible identical to V3 baseline",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v4 camera = V3 camera + shake only up to the Rage Blast (offset <= 14 view px)",
+   "ok": true,
+   "detail": "max offset 1.0 px over output frames 0-688"
+  },
+  {
+   "name": "v4 zoom steps identical to V3 on every frame",
+   "ok": true,
+   "detail": "0 differences"
+  },
+  {
+   "name": "post-blast camera follows Beru's blow-back smoothly (no jump after the shake dies)",
+   "ok": true,
+   "detail": "max 1.0 view px/frame after output frame 701"
+  }
+ ],
+ "warnings": [
+  {
+   "name": "scene02 B very fast frames (>0.9 m/frame, dashes/launches)",
+   "detail": "sim frames [161, 162, 235, 355, 377, 424, 426, 458, 518, 635]: check they read as speed, not a pop"
+  }
+ ],
+ "bookkeeping": {
+  "scene02": {
+   "identical_consecutive_frames": 4,
+   "planned_hit_stop_frames": 54
+  }
+ }
+}
