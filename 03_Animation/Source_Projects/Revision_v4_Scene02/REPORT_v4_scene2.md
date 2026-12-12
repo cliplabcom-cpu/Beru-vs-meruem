@@ -33,7 +33,7 @@ Only existing V3 choreography attacks are used; **no new attacks were invented.*
 - Meruem: tail strikes, strikes/punches, forearm rip (cutting off limbs is canon - he severs Netero's leg and arm), aura-based Rage Blast (project ledger: spherical aura detonation).
 - Beru: claw rake, wing/flight speed, healing/regeneration (canon: regrew arm and wings), Paralysis Poison.
 Sources: Solo Leveling Fandom "Ant King" page; TV Tropes Hunter x Hunter recap/characters pages.
-**Needs your decision:** the choreography has Beru *stab* poison into Meruem's forearm (f254). In canon the poison is *spat from the mouth*. I did not change the choreography (you asked me not to). Options: (a) keep as is, (b) re-time f252-254 as a spit.
+**Decision (user, 2026-12-13): KEEP the stab as choreographed.** Original note:  the choreography has Beru *stab* poison into Meruem's forearm (f254). In canon the poison is *spat from the mouth*. I did not change the choreography (you asked me not to). Options: (a) keep as is, (b) re-time f252-254 as a spit.
 **Not verified:** the canonical visual look of the Rage Blast (kept the project ledger's spherical aura detonation); Photon/tail details were only partly re-confirmed online.
 
 ## Known limitations
