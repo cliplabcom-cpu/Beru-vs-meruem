@@ -1,6 +1,6 @@
 # Scene 3 continuity plan (for review)
 
-Date: 13 Dec 2026. Nothing has been built or rendered. Source: branch `revision/v4-scene2-pixelfx` (commit 2c1dfc4), read only.
+Date: 13 Dec 2026. No picture has been built or rendered. Source: branch `revision/v4-scene2-pixelfx` (commit 2c1dfc4), read only.
 
 ## Read this first
 **Scene 2 does not end on the aftermath. It ends in the middle of the Rage Blast.** On the last frame (719) the blast ring is still expanding, Beru is still airborne and tumbling, and Meruem is still in his release pose. Scene 3 has to finish that moment before any aftermath.
@@ -73,6 +73,11 @@ This uses only attacks already in Scenes 1-2, keeps Meruem on top (80/20 verdict
 5. Check the ledger, forearm position and world damage against the saved files.
 6. Time the storyboard with sound and placeholder markers, and review before any full render.
 
-## Open decisions
-- Approve or edit the storyboard and the two proposed lines.
-- Approve the scorch-mark rule.
+## Decisions
+Approved 13 Dec 2026: the storyboard, the two new lines and the scorch-mark rule.
+
+## Progress
+- **Sound only, built 13 Dec:** 30.000 s, 48 kHz stereo, mix plus effects, ambience and music stems. No voices; dialogue is silent.
+- Script: `03_Animation/Source_Projects/Revision_v4_Scene03/src/audio_scene03.py` (reuses V4's `audio3.py` unchanged).
+- Checked by measurement, not by listening: Scene 2's effects replay matches its saved stem; the blast tail carries over; the level just before and after the join is -12.0 and -12.5 dB.
+- Picture: not started.
