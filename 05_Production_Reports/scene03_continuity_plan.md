@@ -62,7 +62,7 @@ This uses only attacks already in Scenes 1-2, keeps Meruem on top (80/20 verdict
 3. **The blast would vanish at the cut.** The saved street does not include the ring, airborne dust, debris or aura.
 4. **Audio truncation.** The boom starts only 1.3 s before Scene 2 ends.
 5. **Camera restart.** A still camera at frame 0 would show as a hitch.
-6. **Branch mix-up.** V4 is not on `main`. Starting from `main` would give V3.
+6. **Branch mix-up.** Resolved: V4 was merged into `main` on 14 Dec. The Scene 3 material is still on `docs/scene03-continuity-plan`.
 7. **Visual quality is unproven.** The automated checks do not judge it, and the V4 report says a full-speed human watch is still needed.
 
 ## 6. Production plan
