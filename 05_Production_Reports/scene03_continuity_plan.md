@@ -80,4 +80,5 @@ Approved 13 Dec 2026: the storyboard, the two new lines and the scorch-mark rule
 - **Sound only, built 13 Dec:** 30.000 s, 48 kHz stereo, mix plus effects, ambience and music stems. No voices; dialogue is silent.
 - Script: `03_Animation/Source_Projects/Revision_v4_Scene03/src/audio_scene03.py` (reuses V4's `audio3.py` unchanged).
 - Checked by measurement, not by listening: Scene 2's effects replay matches its saved stem; the blast tail carries over; the level just before and after the join is -12.0 and -12.5 dB.
-- Picture: not started.
+- **Effect layers only, built 14 Dec:** transparent blast tail carried from Scene 2's last frame, five impact clips and a timing list, in `Revision_v4_Scene03/out/scene03/fx/` (script `src/fx_scene03.py`). They reuse V4's PixelFX sheets and colours. Placing the impact clips and holding them through hit-stops is left to the animator.
+- Picture of the characters: not started.
