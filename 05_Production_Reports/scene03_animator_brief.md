@@ -4,6 +4,13 @@
 
 Output: 1920x1080, 24 fps, 720 frames, with a clean version and a dialogue version.
 
+## Character reference illustrations (supplied by the project owner, 15 Dec 2026)
+- `01_Character_Design/Beru/Model_Sheets/beru_reference_illustration_user_supplied.png`: single front view; dark navy insectoid, long curved antennae, violet wings, red seam lines, clawed hands and feet.
+- `01_Character_Design/Meruem/Model_Sheets/meruem_turnaround_illustration_user_supplied.png`: front, side and back; ivory and mint body, dark-green panels, purple markings, swept crest, long segmented tail.
+- The Beru sheet shows **four** glowing eyes (two pairs). The project rule is exactly two. The animator should confirm which applies.
+- Beru has no side or back view yet.
+- These are painted illustrations; Scenes 1-2 use simplified pixel versions. Match the pixel versions for scale and style.
+
 ## Where everything is
 | What | Branch | Path |
 |---|---|---|
@@ -47,4 +54,4 @@ Dialogue (new lines, approved): Meruem, "Your king is not here." Beru, "He does 
 - **Background:** `background/scene03_street_full.png` is the whole street to frame your camera on.
 
 ## Known faults carried from earlier scenes
-Craters sit at the far left of the street instead of under the hits, and one blast scorch mark hangs in mid-air over a shop window. Both are left in so Scene 3 matches Scene 2.
+Craters sit at the far left of the street instead of under the hits, and one blast scorch mark hangs in mid-air over a shop window. Both are left in so Scene 3 matches Scene 2. The fix is written up in `scene03_environment_fix_note.md`; it needs Scenes 1-2 re-rendered.

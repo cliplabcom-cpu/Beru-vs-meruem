@@ -83,4 +83,5 @@ Approved 13 Dec 2026: the storyboard, the two new lines and the scorch-mark rule
 - **Effect layers only, built 14 Dec:** transparent blast tail carried from Scene 2's last frame, five impact clips and a timing list, in `Revision_v4_Scene03/out/scene03/fx/` (script `src/fx_scene03.py`). They reuse V4's PixelFX sheets and colours. Placing the impact clips and holding them through hit-stops is left to the animator.
 - **Background only, built 14 Dec:** the saved Scene 2 street as a full still, a 4-second preview with the carried blast ring and sound, and a comparison with Scene 2's last frame, in `Revision_v4_Scene03/out/scene03/background/` (script `src/bg_scene03.py`). All Scene 1 damage pixels are present.
 - **Found in V3 and V4, not changed:** (1) craters are misplaced. `world.crater()` expects pixels but is called with `x / 64.0`, so they pile up at the far left of the street. (2) The blast's scorch mark sits in mid-air over a shop window, which shows once the effects clear.
-- Picture of the characters: not started.
+- **15-16 Dec:** owner's two character reference illustrations added to `01_Character_Design/*/Model_Sheets/`; crater and scorch fix written up in `scene03_environment_fix_note.md` (not applied); animator brief updated.
+- Character animation: not started. It is outside what Claude will produce, so it goes to the animator using the brief.
