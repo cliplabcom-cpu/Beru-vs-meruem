@@ -1,0 +1,9 @@
+frame,time_s,action,clip,length_frames,pivot_x,pivot_y
+48,2.0,body lands,heavy-landing__dust.mov,40,176,120
+269,11.208,drops back,heavy-landing__dust.mov,40,176,120
+450,18.75,"claw rake, mostly slipped",hit-spark__beru.mov,13,88,128
+504,21.0,tail hit on arm,crit-hit__mer.mov,23,168,212
+515,21.458,grip,blunt-hit__dust.mov,23,128,144
+552,23.0,claw rake on torso,hit-spark__beru.mov,13,88,128
+635,26.458,strike,blunt-hit__dust.mov,23,128,144
+644,26.833,into wall,ground-slam__dust.mov,78,288,328

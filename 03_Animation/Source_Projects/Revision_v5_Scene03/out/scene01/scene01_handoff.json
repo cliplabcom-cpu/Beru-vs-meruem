@@ -1,0 +1,46 @@
+{
+ "beru_wounds": [
+  {
+   "t0": 572,
+   "part": "fa_a",
+   "u": 0.5,
+   "kind": "scorch",
+   "len": 5
+  },
+  {
+   "t0": 572,
+   "part": "fa_b",
+   "u": 0.55,
+   "kind": "scorch",
+   "len": 5
+  },
+  {
+   "t0": 599,
+   "part": "pauld",
+   "u": 0,
+   "kind": "crack",
+   "ang": 35,
+   "len": 9
+  },
+  {
+   "t0": 599,
+   "part": "head",
+   "u": 0.55,
+   "s": -2,
+   "kind": "cut",
+   "ang": 70,
+   "len": 7,
+   "drip": 9
+  },
+  {
+   "t0": 599,
+   "part": "torso",
+   "u": 0.6,
+   "s": 2,
+   "kind": "crack",
+   "ang": 25,
+   "len": 12
+  }
+ ],
+ "note": "Scene 2 starts from these wounds with t0=0; the world layer is scene01_world_end.npz"
+}

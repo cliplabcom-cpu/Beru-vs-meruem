@@ -1,0 +1,743 @@
+{
+ "frames": [
+  {
+   "filename": "rage-gather 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 1",
+   "frame": {
+    "x": 560,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 2",
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 3",
+   "frame": {
+    "x": 1680,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 4",
+   "frame": {
+    "x": 2240,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 5",
+   "frame": {
+    "x": 2800,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 6",
+   "frame": {
+    "x": 0,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 7",
+   "frame": {
+    "x": 560,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 8",
+   "frame": {
+    "x": 1120,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 9",
+   "frame": {
+    "x": 1680,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 10",
+   "frame": {
+    "x": 2240,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 11",
+   "frame": {
+    "x": 2800,
+    "y": 500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 12",
+   "frame": {
+    "x": 0,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 13",
+   "frame": {
+    "x": 560,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 14",
+   "frame": {
+    "x": 1120,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 15",
+   "frame": {
+    "x": 1680,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 16",
+   "frame": {
+    "x": 2240,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 17",
+   "frame": {
+    "x": 2800,
+    "y": 1000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 18",
+   "frame": {
+    "x": 0,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 19",
+   "frame": {
+    "x": 560,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 20",
+   "frame": {
+    "x": 1120,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 21",
+   "frame": {
+    "x": 1680,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 22",
+   "frame": {
+    "x": 2240,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 23",
+   "frame": {
+    "x": 2800,
+    "y": 1500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 24",
+   "frame": {
+    "x": 0,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 25",
+   "frame": {
+    "x": 560,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 26",
+   "frame": {
+    "x": 1120,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 27",
+   "frame": {
+    "x": 1680,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 28",
+   "frame": {
+    "x": 2240,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 29",
+   "frame": {
+    "x": 2800,
+    "y": 2000,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 30",
+   "frame": {
+    "x": 0,
+    "y": 2500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  },
+  {
+   "filename": "rage-gather 31",
+   "frame": {
+    "x": 560,
+    "y": 2500,
+    "w": 560,
+    "h": 500
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 560,
+    "h": 500
+   },
+   "sourceSize": {
+    "w": 560,
+    "h": 500
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "rage-gather.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 3360,
+   "h": 3000
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "rage-gather",
+    "from": 0,
+    "to": 31,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "explosions/rage-gather",
+   "name": "Rage gather",
+   "fps": 30,
+   "loop": false,
+   "frames": 32,
+   "frameSize": [
+    560,
+    500
+   ],
+   "pivot": [
+    280,
+    250
+   ],
+   "columns": 6
+  }
+ }
+}
