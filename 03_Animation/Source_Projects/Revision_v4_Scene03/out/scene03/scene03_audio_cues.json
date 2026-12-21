@@ -1,0 +1,188 @@
+[
+ {
+  "time_s": 2.0,
+  "frame": 48,
+  "sound": "body lands",
+  "pan": -0.2
+ },
+ {
+  "time_s": 2.25,
+  "frame": 54,
+  "sound": "roll/scrape",
+  "pan": -0.3
+ },
+ {
+  "time_s": 2.75,
+  "frame": 66,
+  "sound": "scrape to stop",
+  "pan": -0.35
+ },
+ {
+  "time_s": 4.292,
+  "frame": 103,
+  "sound": "rubble settles",
+  "pan": -0.4
+ },
+ {
+  "time_s": 6.208,
+  "frame": 149,
+  "sound": "loose grit",
+  "pan": 0.3
+ },
+ {
+  "time_s": 8.417,
+  "frame": 202,
+  "sound": "strained breath",
+  "pan": -0.3
+ },
+ {
+  "time_s": 9.292,
+  "frame": 223,
+  "sound": "hand pushes up",
+  "pan": -0.3
+ },
+ {
+  "time_s": 10.083,
+  "frame": 242,
+  "sound": "wing stutter",
+  "pan": -0.3
+ },
+ {
+  "time_s": 10.542,
+  "frame": 253,
+  "sound": "wing stutter",
+  "pan": -0.3
+ },
+ {
+  "time_s": 10.833,
+  "frame": 260,
+  "sound": "wing fails",
+  "pan": -0.3
+ },
+ {
+  "time_s": 11.208,
+  "frame": 269,
+  "sound": "drops back",
+  "pan": -0.3
+ },
+ {
+  "time_s": 11.917,
+  "frame": 286,
+  "sound": "regrowth stalls",
+  "pan": -0.3
+ },
+ {
+  "time_s": 12.5,
+  "frame": 300,
+  "sound": "breath",
+  "pan": -0.3
+ },
+ {
+  "time_s": 16.0,
+  "frame": 384,
+  "sound": "footstep",
+  "pan": 0.45
+ },
+ {
+  "time_s": 16.583,
+  "frame": 398,
+  "sound": "footstep",
+  "pan": 0.35
+ },
+ {
+  "time_s": 17.208,
+  "frame": 413,
+  "sound": "footstep",
+  "pan": 0.25
+ },
+ {
+  "time_s": 17.792,
+  "frame": 427,
+  "sound": "footstep",
+  "pan": 0.15
+ },
+ {
+  "time_s": 18.5,
+  "frame": 444,
+  "sound": "lunge",
+  "pan": -0.2
+ },
+ {
+  "time_s": 18.75,
+  "frame": 450,
+  "sound": "claw rake, mostly slipped",
+  "pan": 0
+ },
+ {
+  "time_s": 20.708,
+  "frame": 497,
+  "sound": "tail swing",
+  "pan": 0.2
+ },
+ {
+  "time_s": 21.0,
+  "frame": 504,
+  "sound": "tail hit on arm",
+  "pan": -0.1
+ },
+ {
+  "time_s": 21.458,
+  "frame": 515,
+  "sound": "grip",
+  "pan": -0.1
+ },
+ {
+  "time_s": 23.0,
+  "frame": 552,
+  "sound": "claw rake on torso",
+  "pan": 0.05
+ },
+ {
+  "time_s": 23.667,
+  "frame": 568,
+  "sound": "half step",
+  "pan": 0.1
+ },
+ {
+  "time_s": 26.208,
+  "frame": 629,
+  "sound": "drive back swing",
+  "pan": 0.1
+ },
+ {
+  "time_s": 26.458,
+  "frame": 635,
+  "sound": "strike",
+  "pan": -0.2
+ },
+ {
+  "time_s": 26.833,
+  "frame": 644,
+  "sound": "into wall",
+  "pan": -0.55
+ },
+ {
+  "time_s": 27.5,
+  "frame": 660,
+  "sound": "rising tone",
+  "pan": 0
+ },
+ {
+  "time_s": 27.708,
+  "frame": 665,
+  "sound": "heartbeat",
+  "pan": 0
+ },
+ {
+  "time_s": 28.458,
+  "frame": 683,
+  "sound": "heartbeat",
+  "pan": 0
+ },
+ {
+  "time_s": 29.208,
+  "frame": 701,
+  "sound": "heartbeat",
+  "pan": 0
+ }
+]
