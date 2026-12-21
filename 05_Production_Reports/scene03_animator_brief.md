@@ -1,3 +1,5 @@
+> **SUPERSEDED (21 Dec 2026).** This was the pre-production brief for a hand animator. Scene 3 was instead produced with the procedural pixel rig and revised after a frame-by-frame review. Current documents: `Scene03_Production_Report_v5.md` (final report) and `Scene03_Visual_QA_Review_v5.md` (timestamped review). Kept for history; do not use its job description, its "four eyes" question (answered: two eyes) or its statement that characters still need to be animated.
+
 # Scene 3 animator brief
 
 **Job:** draw and animate the two fighters for Scene 3 (30 s), following on directly from Scene 2 V4. Background, effects and sound are already made.

@@ -53,6 +53,31 @@ def tail_strike(i, n, f, t, theta, rest_i):
             return va + (vb - va) * u
 
 
+WHIP2_FROM = 666   # strikes at/after this sim frame (Scene 3) use the travelling-wave whip; earlier ones keep the approved Scene 1-2 motion
+
+
+def tail_whip2(i, n, f, t, theta, rest_i):
+    """Scene 3 whip: the wave takes ~8 frames to run base->tip, the tail is drawn back and coiled before it snaps,
+    the tip lands on frame t, then curls through and recoils (no rigid rotating rod)."""
+    ft = f + (n - 1 - i) * 0.85
+    bend = (i - (n - 1) / 2.0)
+    keys = [(t - 15, rest_i),
+            (t - 9, 150 - bend * 16),                # draw back and coil
+            (t - 6, 138 - bend * 20),                # anticipation: a hair further back
+            (t - 3, 240 - bend * 5),                 # whips over the top
+            (t, 360 + theta + bend * 1.5),           # contact
+            (t + 4, 360 + theta + 28 + bend * 9),    # follow-through, tip curls
+            (t + 9, 325 + theta - bend * 7),         # recoil
+            (t + 17, rest_i)]
+    if ft <= keys[0][0] or ft >= keys[-1][0]:
+        return rest_i
+    for (a, va), (b, vb) in zip(keys, keys[1:]):
+        if a <= ft <= b:
+            u = (ft - a) / (b - a)
+            u = u ** 1.7 if b == t else (u ** 1.4 if b == t - 3 else u * u * (3 - 2 * u))
+            return va + (vb - va) * u
+
+
 def leg_ik(hip, target, l1, l2, f):
     """Angles (local facing-right frame) for thigh and shin so the ankle reaches target; knee bends forward."""
     d = target - hip
@@ -221,8 +246,9 @@ class Animator:
             target += local_vx * 0.35 * (i / n) - clamp(vel[1], -10, 10) * 0.5 * (i / n)
             new[i], new_v[i] = step_spring(self.tail[i], self.tail_v[i], target, 0.40 - i * 0.012, 0.60)
         for t, theta in self.strikes:
-            if t - 11 - n * 0.3 <= f <= t + 14:
-                driven = [tail_strike(i, n, f, t, theta, rest[i]) for i in range(n)]
+            v2 = t >= WHIP2_FROM
+            if t - 11 - n * 0.3 - (4 + n * 0.55 if v2 else 0) <= f <= t + (17 if v2 else 14):
+                driven = [(tail_whip2 if v2 else tail_strike)(i, n, f, t, theta, rest[i]) for i in range(n)]
                 new_v = [driven[i] - self.tail[i] for i in range(n)]
                 new_v = [clamp(v, -25, 25) * 0.5 for v in new_v]
                 new = driven
