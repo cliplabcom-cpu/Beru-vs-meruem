@@ -1,0 +1,174 @@
+{
+ "beru_wounds": [
+  {
+   "t0": 0,
+   "part": "fa_a",
+   "u": 0.5,
+   "kind": "scorch",
+   "len": 5
+  },
+  {
+   "t0": 0,
+   "part": "fa_b",
+   "u": 0.55,
+   "kind": "scorch",
+   "len": 5
+  },
+  {
+   "t0": 0,
+   "part": "pauld",
+   "u": 0,
+   "kind": "crack",
+   "ang": 35,
+   "len": 9
+  },
+  {
+   "t0": 0,
+   "part": "head",
+   "u": 0.55,
+   "s": -2,
+   "kind": "cut",
+   "ang": 70,
+   "len": 7,
+   "drip": 9
+  },
+  {
+   "t0": 0,
+   "part": "torso",
+   "u": 0.6,
+   "s": 2,
+   "kind": "crack",
+   "ang": 25,
+   "len": 12
+  },
+  {
+   "t0": 198,
+   "part": "torso",
+   "u": 0.75,
+   "s": 3,
+   "kind": "crack",
+   "ang": -30,
+   "len": 13
+  },
+  {
+   "t0": 198,
+   "part": "head",
+   "u": 0.7,
+   "s": 0,
+   "kind": "cut",
+   "ang": 80,
+   "len": 6,
+   "drip": 8
+  },
+  {
+   "t0": 272,
+   "part": "lg_a",
+   "u": 0.5,
+   "kind": "crack",
+   "ang": 60,
+   "len": 8
+  },
+  {
+   "t0": 362,
+   "part": "head",
+   "u": 0.3,
+   "s": 2,
+   "kind": "crack",
+   "ang": 20,
+   "len": 9
+  },
+  {
+   "t0": 380,
+   "part": "torso",
+   "u": 0.3,
+   "s": -3,
+   "kind": "cut",
+   "ang": 40,
+   "len": 12,
+   "drip": 10
+  },
+  {
+   "t0": 428,
+   "part": "torso",
+   "u": 0.45,
+   "s": 1,
+   "kind": "crack",
+   "ang": -50,
+   "len": 14
+  },
+  {
+   "t0": 542,
+   "part": "torso",
+   "u": 0.5,
+   "s": -2,
+   "kind": "cut",
+   "ang": 60,
+   "len": 12,
+   "drip": 12
+  }
+ ],
+ "meruem_wounds": [
+  {
+   "t0": 164,
+   "part": "ua_a",
+   "u": 0.85,
+   "kind": "slash",
+   "ang": 40,
+   "len": 12,
+   "drip": 10
+  },
+  {
+   "t0": 254,
+   "part": "fa_a",
+   "u": 0.55,
+   "kind": "puncture"
+  },
+  {
+   "t0": 254,
+   "part": "fa_a",
+   "u": 0.55,
+   "kind": "veins",
+   "reach": 1.45,
+   "grow": 150
+  },
+  {
+   "t0": 356,
+   "part": "torso",
+   "u": 0.62,
+   "s": -2,
+   "kind": "slash",
+   "ang": 55,
+   "len": 16,
+   "drip": 14
+  },
+  {
+   "t0": 538,
+   "part": "head",
+   "u": 0.55,
+   "s": 2,
+   "kind": "cut",
+   "ang": -35,
+   "len": 11,
+   "drip": 14
+  }
+ ],
+ "severed_forearm": [
+  {
+   "x": 468.1533516262147,
+   "y": 1059.1843174330033,
+   "rest": true,
+   "ang": 8.0
+  }
+ ],
+ "beru_state": {
+  "sevA": 1,
+  "wtear": 1.0,
+  "regen": 0.5,
+  "note": "regen is capped at 50% (ledger); stump leaks"
+ },
+ "meruem_state": {
+  "poisoned_arm": "A",
+  "veins_reach": 1.45,
+  "aura": 1.0
+ }
+}
