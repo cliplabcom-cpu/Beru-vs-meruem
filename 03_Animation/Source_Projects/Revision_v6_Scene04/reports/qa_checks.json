@@ -1,0 +1,81 @@
+{
+ "M_min_clearance_m": [
+  0.18,
+  437
+ ],
+ "M_overlap_frames": [],
+ "B_min_clearance_m": [
+  0.27,
+  472
+ ],
+ "B_overlap_frames": [],
+ "tail_reach_m": [
+  [
+   432,
+   0.94
+  ],
+  [
+   435,
+   0.94
+  ],
+  [
+   438,
+   0.97
+  ],
+  [
+   441,
+   1.02
+  ],
+  [
+   444,
+   1.21
+  ],
+  [
+   447,
+   0.85
+  ]
+ ],
+ "lamp_hit_frame_height": [
+  456,
+  4.88
+ ],
+ "lamp_stump_after_crash_m": 0.89,
+ "rest_angle": -3,
+ "wreck_lowest_row_vs_road_px": [
+  -5,
+  -1
+ ],
+ "wreck_span_m": [
+  12.81,
+  16.59
+ ],
+ "floor_break_frames": {
+  "1": [
+   660,
+   664
+  ],
+  "2": [
+   673,
+   679
+  ],
+  "3": [
+   687,
+   690
+  ],
+  "4": [
+   696,
+   700
+  ],
+  "5": [
+   703,
+   706
+  ]
+ },
+ "last_impact": 719,
+ "chunks": 90,
+ "slabs": 12,
+ "chunks_not_landed": 0,
+ "rubble_right_edge_m": 18.81,
+ "other_building_pixels_changed": 0,
+ "awning_layer_pixels": 2926
+}
