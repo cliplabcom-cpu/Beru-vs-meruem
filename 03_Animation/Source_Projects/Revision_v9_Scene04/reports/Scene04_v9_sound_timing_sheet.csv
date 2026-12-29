@@ -1,0 +1,86 @@
+frame,time_s,category,visible_event,final_sound_needed
+36,1.500,brick,hole rim crumbles under the grip,dry grit and small brick fall
+42,1.750,wings,near wing opens (needs animation),ragged wing flutter
+60,2.500,character impact,claw on forearm guard,hard chitin clack
+60,2.500,character impact,claw on forearm guard,low body hit under the clack
+72,3.000,character impact,two-foot kick,blunt double impact
+73,3.042,concrete,skid grooves open,"stone scrape, 1 s"
+96,4.000,character impact,B lands on feet and claw,light landing
+134,5.583,brick,wall kick compression,brick crunch
+134,5.583,glass,window pane cracks,single pane crack
+152,6.333,character impact,claw on shoulder guard,clack and grunt placeholder
+167,6.958,concrete,B skids on landing,short scrape
+176,7.333,character impact,claw on forearm,clack
+188,7.833,character impact,low rake on shin,rake on chitin and road
+212,8.833,character impact,punch to shoulder,"silence 209-211, then heavy punch"
+224,9.333,concrete,B stops the roll with his claw,"claw dig, grit"
+252,10.500,whoosh,"tail wave, miss at 260",long tail whoosh
+280,11.667,character impact,tail hits B chest; he grabs on,thick slap then grab scrape
+283,11.792,movement,tail sags and hauls under weight,strain creak
+296,12.333,whoosh,slam accelerates,heavy swing whoosh
+304,12.667,concrete,"back-first slam, crater",heaviest body hit so far plus road break
+304,12.667,rubble,crater debris,chunks landing
+310,12.917,metal,street lamp tilts,metal groan
+330,13.750,character impact,claw rake across flank,"sharp rake, M grunt placeholder"
+338,14.083,concrete,M heels cut two grooves,stone scrape
+384,16.000,character impact,M backward-leap landing,"quiet controlled landing, sidewalk crack"
+408,17.000,character impact,second landing,"same, slightly heavier"
+431,17.958,character impact,landing beside car,same
+432,18.000,car movement,tail takes the weight,low metal strain
+437,18.208,car movement,rear wheels leave road,suspension creak and springs
+438,18.250,car movement,heave,rising strain
+444,18.500,car movement,"launch, flight to 473",air whoosh of a heavy body
+456,19.000,glass,car clips street lamp,lamp glass and pole snap
+456,19.000,metal,lamp pole snaps,sharp metal crack
+466,19.417,metal,slide shears off the hydrant,iron snap and clank
+470,19.583,metal,knocked lamp pole lands,long pole clatter
+474,19.750,car collision,car hits shopfront,main crash: body panel boom
+474,19.750,car collision,crumple,panel crunch
+475,19.792,glass,shop window bursts,large glass burst with long tail
+475,19.792,concrete,facade hole opens,brick and concrete break
+478,19.917,character impact,claw up into M guard,clack
+480,20.000,metal,hydrant lands on the sidewalk,heavy iron clank
+481,20.042,car collision,wreck settles,second body thump and metal groan
+483,20.125,rubble,small debris lands,pebbles and glass tinkle
+484,20.167,car movement,loose wheel rolls (stops ~515),rubber roll fading out
+496,20.667,movement,"M leaps to balcony, B follows",two quick leap whooshes
+512,21.333,character impact,claw on forearm,clack with metal ring
+525,21.875,car movement,loose wheel tips flat,rubber slap and rim ring
+532,22.167,character impact,tail into B flank,heavy tail thud
+534,22.250,metal,balcony rail bends,metal groan
+539,22.458,metal,bolts pop,three sharp pings
+543,22.625,metal,slab breaks free,tearing metal and concrete snap
+556,23.167,character impact,heel claws on shoulder,loudest character hit
+561,23.375,glass,window frame breaks,frame crack and glass
+564,23.500,concrete,balcony slab smashes,concrete and iron crash
+570,23.750,brick,B catches the wall,claw scrape on brick
+583,24.292,character impact,"M lands, road dishes",deep landing and road crunch
+600,25.000,whoosh,dive,dive rush
+612,25.500,whoosh,claw misses cheek,thin close pass
+618,25.750,character impact,hand closes on ankle,"one dry grip crunch, then silence"
+625,26.042,whoosh,swing past,body swing whoosh
+643,26.792,whoosh,release,throw whoosh
+652,27.167,character impact,B hits car and wall,"impact boom, white frame"
+655,27.292,structural,building takes the load (nothing visible yet),deep metal and timber groan
+660,27.500,structural,ground floor fails,first big structural crack
+660,27.500,collapse bed,660-719 continuous,low rumble under the whole collapse
+668,27.833,floor slab,first mass hits pile,floor impact 1
+673,28.042,structural,floor 2 breaks away,crack
+680,28.333,structural,upper part splits and leans,long metal shear
+682,28.417,character impact,M lands clear at 19.5,"light landing, right side"
+687,28.625,structural,floor 3 breaks,crack
+688,28.667,floor slab,floor 2 reaches pile,floor impact 2
+696,29.000,structural,floor 4 breaks,crack
+698,29.083,floor slab,floor 3 reaches pile,floor impact 3
+703,29.292,structural,roof section breaks,crack
+708,29.500,floor slab,floor 4 reaches pile,floor impact 4
+712,29.667,floor slab,floor 5 and roof land,floor impact 5
+719,29.958,debris,last chunk lands,final settling crash
+714,29.750,rubble,blocks over Beru heave,grinding stone
+721,30.042,rubble,pile settles,trickling rubble and grit
+724,30.167,rubble,blocks slide off the pile,stone tumble
+726,30.250,movement,B arm buckles (needs animation),small slide of rubble
+731,30.458,voice placeholder,"B breathing, struggling",strained breath
+740,30.833,movement,B stands,one deep drum or heavy footing
+750,31.250,ambience,hold,thin wind
+758,31.583,voice placeholder,held look,one slow breath
